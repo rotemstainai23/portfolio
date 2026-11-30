@@ -1,12 +1,12 @@
 window.DAILY_DATA = {
-  "generated": "2026-11-27",
-  "generated_time": "10:21",
-  "market_date": "2026-11-27",
+  "generated": "2026-11-30",
+  "generated_time": "10:50",
+  "market_date": "2026-11-30",
   "has_alerts": false,
   "alert_tickers": [],
   "macro": {
-    "spy_chg_pct": -0.29,
-    "qqq_chg_pct": -0.65,
+    "spy_chg_pct": 1.62,
+    "qqq_chg_pct": 2.69,
     "vix": null
   },
   "holdings": [
@@ -14,41 +14,28 @@ window.DAILY_DATA = {
       "ticker": "NVDA",
       "sector": "AI / Semiconductors",
       "layer": "Growth",
-      "price": 149.3,
-      "chg_pct": -3.91,
-      "vol_ratio": 1.2,
-      "rsi": 37.7,
-      "w52_pos_pct": 21,
+      "price": 150.49,
+      "chg_pct": 0.8,
+      "vol_ratio": 0.5,
+      "rsi": 35.8,
+      "w52_pos_pct": 22,
       "analyst_target": 242.43,
-      "analyst_upside_pct": 62.4,
+      "analyst_upside_pct": 61.1,
       "days_to_earnings": null,
       "verdict": null,
-      "news": [
-        {
-          "title": "Nvidia, AI Fears Jolt Markets: Market Snapshot",
-          "url": "https://finance.yahoo.com/video/nvidia-ai-fears-jolt-markets-082748065.html?.tsrc=rss"
-        },
-        {
-          "title": "Former SEC Chair Gensler: Nvidia Has “a Disclosure Vulnerability.” The White House’s Huang Assurances May Have to Be Filed",
-          "url": "https://www.tikr.com/blog/former-sec-chair-gensler-nvidia-has-a-disclosure-vulnerability-the-white-houses-huang-assurances-may-have-to-be-filed?ref=yahoofinance&tlnk=yf-261127-h7247f3q&.tsrc=rss"
-        },
-        {
-          "title": "Michael Burry Shares Stark Warning About AI Boom, as Nvidia, Oracle and Meta Face Surging Debt Insurance Costs",
-          "url": "https://finance.yahoo.com/technology/ai/articles/michael-burry-shares-stark-warning-063128312.html?.tsrc=rss"
-        }
-      ]
+      "news": []
     },
     {
       "ticker": "MSFT",
       "sector": "Tech / Cloud / AI",
       "layer": "Stability",
-      "price": 489.93,
-      "chg_pct": -1.25,
-      "vol_ratio": 0.9,
-      "rsi": 28.7,
-      "w52_pos_pct": 67,
+      "price": 492.85,
+      "chg_pct": 0.6,
+      "vol_ratio": 0.4,
+      "rsi": 32.1,
+      "w52_pos_pct": 68,
       "analyst_target": 637.36,
-      "analyst_upside_pct": 30.1,
+      "analyst_upside_pct": 29.3,
       "days_to_earnings": null,
       "verdict": null,
       "news": []
@@ -57,55 +44,42 @@ window.DAILY_DATA = {
       "ticker": "GOOG",
       "sector": "Tech / Search / AI",
       "layer": "Stability",
-      "price": 270.98,
-      "chg_pct": -2.02,
-      "vol_ratio": 1.0,
-      "rsi": 42.8,
-      "w52_pos_pct": 7,
+      "price": 272.44,
+      "chg_pct": 0.54,
+      "vol_ratio": 0.5,
+      "rsi": 42.2,
+      "w52_pos_pct": 8,
       "analyst_target": 389.0,
-      "analyst_upside_pct": 43.6,
+      "analyst_upside_pct": 42.8,
       "days_to_earnings": null,
       "verdict": null,
-      "news": [
-        {
-          "title": "5 Best Quantum Computing Stocks To Buy for 2027",
-          "url": "https://finance.yahoo.com/technology/articles/5-best-quantum-computing-stocks-032149616.html?.tsrc=rss"
-        },
-        {
-          "title": "5 Best Tech Stocks to Buy for 2027 According to Hedge Funds",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/5-best-tech-stocks-buy-030856400.html?.tsrc=rss"
-        },
-        {
-          "title": "Jensen Huang’s Return Doesn’t Make Nvidia Stock (NVDA) a Buy",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/jensen-huang-return-doesn-t-212200380.html?.tsrc=rss"
-        }
-      ]
+      "news": []
     },
     {
       "ticker": "META",
       "sector": "Social Media / AI",
       "layer": "Growth",
-      "price": 609.89,
-      "chg_pct": 3.4,
-      "vol_ratio": 0.9,
-      "rsi": 51.1,
-      "w52_pos_pct": 35,
+      "price": 628.96,
+      "chg_pct": 3.13,
+      "vol_ratio": 0.6,
+      "rsi": 54.1,
+      "w52_pos_pct": 42,
       "analyst_target": 842.54,
-      "analyst_upside_pct": 38.1,
+      "analyst_upside_pct": 34.0,
       "days_to_earnings": null,
       "verdict": null,
       "news": [
         {
-          "title": "Michael Burry Shares Stark Warning About AI Boom, as Nvidia, Oracle and Meta Face Surging Debt Insurance Costs",
-          "url": "https://finance.yahoo.com/technology/ai/articles/michael-burry-shares-stark-warning-063128312.html?.tsrc=rss"
+          "title": "Trump Warns Europe Off a 3% Digital Tax on Google, Meta and Amazon. Here’s Who Has the Most to Lose",
+          "url": "https://www.tikr.com/blog/trump-warns-europe-off-a-3-digital-tax-on-google-meta-and-amazon-heres-who-has-the-most-to-lose?ref=yahoofinance&tlnk=yf-261130-6cm593h4&.tsrc=rss"
         },
         {
-          "title": "George Soros and 64 Other Big Funds Bought Meta Last Quarter. David Tepper and 33 Others Sold. Who’s Right?",
-          "url": "https://www.tikr.com/blog/george-soros-and-64-other-big-funds-bought-meta-last-quarter-david-tepper-and-33-others-sold-whos-right?ref=yahoofinance&tlnk=yf-261126-jj5cfjgh&.tsrc=rss"
+          "title": "Meta Platforms (META) is Officially the #2 Stock Among Hedge Funds",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/meta-platforms-meta-officially-2-233200335.html?.tsrc=rss"
         },
         {
-          "title": "Meta Faces India Lawsuit Over 5.4 Million Content Restrictions",
-          "url": "https://finance.yahoo.com/technology/articles/meta-faces-india-lawsuit-over-180217910.html?.tsrc=rss"
+          "title": "Big Short’s Steve Eisman Slams CoreWeave: “I Would Not Trust One Word This Management Says”",
+          "url": "https://www.tikr.com/blog/big-shorts-steve-eisman-slams-coreweave-i-would-not-trust-one-word-this-management-says?ref=yahoofinance&tlnk=yf-261129-3j2q42w5&.tsrc=rss"
         }
       ]
     },
@@ -113,42 +87,55 @@ window.DAILY_DATA = {
       "ticker": "AVGO",
       "sector": "Semiconductors",
       "layer": "Growth",
-      "price": 300.86,
-      "chg_pct": -0.07,
-      "vol_ratio": 1.1,
-      "rsi": 52.4,
-      "w52_pos_pct": 11,
+      "price": 312.34,
+      "chg_pct": 3.82,
+      "vol_ratio": 0.5,
+      "rsi": 54.5,
+      "w52_pos_pct": 16,
       "analyst_target": 523.28,
-      "analyst_upside_pct": 73.9,
-      "days_to_earnings": 12,
+      "analyst_upside_pct": 67.5,
+      "days_to_earnings": 9,
       "verdict": null,
-      "news": []
+      "news": [
+        {
+          "title": "Bull of the Day: Celestica (CLS)",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/bull-day-celestica-cls-092000649.html?.tsrc=rss"
+        },
+        {
+          "title": "Broadcom Stock Is Down 30% and Is a Beneficiary of Nvidia's Fall. Here's What I'm Doing With the Stock.",
+          "url": "https://www.fool.com/investing/2026/11/30/broadcom-stock-is-down-30-and-is-a-beneficiary-of-nvidia-s-fall-here-s-what-i-m-doing-with-the-stock/?.tsrc=rss"
+        },
+        {
+          "title": "Alphabet Just Shared Bad News For Broadcom Investors. Here’s Why I’m Not Selling.",
+          "url": "https://www.fool.com/investing/2026/11/29/alphabet-just-shared-bad-news-for-broadcom-investors-here-s-why-i-m-not-selling/?.tsrc=rss"
+        }
+      ]
     },
     {
       "ticker": "MU",
       "sector": "Memory Chips",
       "layer": "Growth",
-      "price": 601.25,
-      "chg_pct": -4.53,
-      "vol_ratio": 1.5,
-      "rsi": 45.5,
-      "w52_pos_pct": 37,
+      "price": 646.95,
+      "chg_pct": 7.6,
+      "vol_ratio": 0.7,
+      "rsi": 46.5,
+      "w52_pos_pct": 41,
       "analyst_target": 1529.69,
-      "analyst_upside_pct": 154.4,
-      "days_to_earnings": 20,
+      "analyst_upside_pct": 136.4,
+      "days_to_earnings": 17,
       "verdict": null,
       "news": [
         {
-          "title": "How Chinese Cloud Order Cuts At Micron Stock Has Changed Its Investment Story",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/chinese-cloud-order-cuts-micron-090948480.html?.tsrc=rss"
+          "title": "Micron Technology (MU) Is Part Of New Long Term DRAM Supply Talks",
+          "url": "https://finance.yahoo.com/technology/articles/micron-technology-mu-part-long-091044979.html?.tsrc=rss"
         },
         {
-          "title": "Micron (MU) Has Secured $32 Billion in Customer Commitments. Here’s Why That Matters",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/micron-mu-secured-32-billion-031249719.html?.tsrc=rss"
+          "title": "3 Stocks Up More Than 20% This Year That I Think Are Still Buys",
+          "url": "https://www.fool.com/investing/2026/11/30/3-stocks-up-more-than-20-this-year-that-i-think-are-still-buys/?.tsrc=rss"
         },
         {
-          "title": "Not Nvidia. Not Micron. If I Could Buy and Hold Only 1 Artificial Intelligence (AI) Semiconductor Stock Through 2030, This Would Be It.",
-          "url": "https://www.fool.com/investing/2026/11/26/not-nvidia-not-micron-if-i-could-buy-and-hold-only-1-artificial-intelligence-ai-semiconductor-stock-through-2030-this-would-be-it/?.tsrc=rss"
+          "title": "MU, SNDK, SKHY Jump Overnight: Analyst Says AI Could Gobble Up A Third Of DRAM Wafer Capacity Next Year",
+          "url": "https://stocktwits.com/news-articles/markets/equity/mu-sndk-skhy-analyst-ai-gobble-up-third-dram-wafer-capacity-next-year/cNR4emBR9FJ?.tsrc=rss"
         }
       ]
     },
@@ -156,11 +143,11 @@ window.DAILY_DATA = {
       "ticker": "IBIT",
       "sector": "Crypto",
       "layer": "Speculation",
-      "price": 34.07,
-      "chg_pct": 0.92,
-      "vol_ratio": 1.3,
-      "rsi": 17.8,
-      "w52_pos_pct": 7,
+      "price": 33.86,
+      "chg_pct": -0.62,
+      "vol_ratio": 0.8,
+      "rsi": 17.7,
+      "w52_pos_pct": 6,
       "analyst_target": null,
       "analyst_upside_pct": null,
       "days_to_earnings": null,
@@ -171,11 +158,11 @@ window.DAILY_DATA = {
       "ticker": "GLDM",
       "sector": "Commodities / Gold",
       "layer": "Stability",
-      "price": 70.69,
-      "chg_pct": 0.61,
-      "vol_ratio": 2.0,
-      "rsi": 22.3,
-      "w52_pos_pct": 7,
+      "price": 72.16,
+      "chg_pct": 2.08,
+      "vol_ratio": 0.5,
+      "rsi": 28.9,
+      "w52_pos_pct": 10,
       "analyst_target": null,
       "analyst_upside_pct": null,
       "days_to_earnings": null,
@@ -199,13 +186,13 @@ window.DAILY_DATA = {
       "ticker": "VST",
       "sector": "Energy / Nuclear",
       "layer": "Growth",
-      "price": 121.32,
-      "chg_pct": 0.5,
-      "vol_ratio": 0.7,
-      "rsi": 57.2,
-      "w52_pos_pct": 15,
+      "price": 122.65,
+      "chg_pct": 1.1,
+      "vol_ratio": 0.3,
+      "rsi": 47.8,
+      "w52_pos_pct": 16,
       "analyst_target": 197.05,
-      "analyst_upside_pct": 62.4,
+      "analyst_upside_pct": 60.7,
       "days_to_earnings": null,
       "verdict": null,
       "news": []
@@ -214,41 +201,67 @@ window.DAILY_DATA = {
       "ticker": "APLD",
       "sector": "AI Infrastructure",
       "layer": "Speculation",
-      "price": 12.29,
-      "chg_pct": 0.57,
-      "vol_ratio": 1.0,
-      "rsi": 43.6,
-      "w52_pos_pct": 4,
+      "price": 12.99,
+      "chg_pct": 5.7,
+      "vol_ratio": 0.6,
+      "rsi": 40.9,
+      "w52_pos_pct": 6,
       "analyst_target": 54.31,
       "analyst_upside_pct": null,
       "days_to_earnings": null,
       "verdict": null,
-      "news": []
+      "news": [
+        {
+          "title": "Applied Digital Just Tumbled 33% in a Month. Can APLD Stock Get Back to $20 in 2027?",
+          "url": "https://247wallst.com/investing/2026/11/26/applied-digital-just-tumbled-33-in-a-month-can-apld-stock-get-back-to-20-in-2027/?.tsrc=rss"
+        },
+        {
+          "title": "“It’s Dead”: Applied Digital Has $11 Billion Riding on CoreWeave’s Record Credit Stress",
+          "url": "https://www.tikr.com/blog/its-dead-applied-digital-has-11-billion-riding-on-coreweaves-record-credit-stress?ref=yahoofinance&tlnk=yf-261126-j6cxr9m2&.tsrc=rss"
+        },
+        {
+          "title": "Lucid Capital Cut Its Applied Digital Target to $40 From $83. It Still Sees 227% Upside",
+          "url": "https://www.tikr.com/blog/lucid-capital-cut-its-applied-digital-target-to-40-from-83-it-still-sees-227-upside?ref=yahoofinance&tlnk=yf-261126-hxqmqqw8&.tsrc=rss"
+        }
+      ]
     },
     {
       "ticker": "OKLO",
       "sector": "Nuclear Energy",
       "layer": "Speculation",
-      "price": 19.47,
-      "chg_pct": 1.41,
-      "vol_ratio": 1.1,
-      "rsi": 50.7,
-      "w52_pos_pct": 2,
+      "price": 20.85,
+      "chg_pct": 7.09,
+      "vol_ratio": 0.4,
+      "rsi": 41.5,
+      "w52_pos_pct": 4,
       "analyst_target": 55.43,
-      "analyst_upside_pct": 184.7,
+      "analyst_upside_pct": 165.9,
       "days_to_earnings": null,
       "verdict": null,
-      "news": []
+      "news": [
+        {
+          "title": "Oklo Wants to Make Nuclear Fuel for Other Companies. Could That Be Its First Real Revenue?",
+          "url": "https://www.fool.com/investing/2026/11/29/oklo-wants-to-make-nuclear-fuel-for-other-companies-could-that-be-its-first-real-revenue/?.tsrc=rss"
+        },
+        {
+          "title": "Could $5,000 in NuScale Power Stock Set You Up for Life? (Hint: Yes, But There's a Catch)",
+          "url": "https://www.fool.com/investing/2026/11/28/could-usd5-000-in-nuscale-power-stock-set-you-up-for-life-hint-yes-but-there-s-a-catch/?.tsrc=rss"
+        },
+        {
+          "title": "Oklo vs. NuScale Power: Which Nuclear Stock Will Rise 100% First?",
+          "url": "https://www.fool.com/investing/2026/11/28/oklo-vs-nuscale-power-which-nuclear-stock-will-rise-100-first/?.tsrc=rss"
+        }
+      ]
     },
     {
       "ticker": "DRAM",
       "sector": "Memory Chips",
       "layer": "Growth",
-      "price": 34.83,
-      "chg_pct": -3.03,
-      "vol_ratio": 1.2,
-      "rsi": 46.7,
-      "w52_pos_pct": 16,
+      "price": 37.57,
+      "chg_pct": 7.87,
+      "vol_ratio": 0.7,
+      "rsi": 47.4,
+      "w52_pos_pct": 21,
       "analyst_target": null,
       "analyst_upside_pct": null,
       "days_to_earnings": null,
@@ -272,13 +285,13 @@ window.DAILY_DATA = {
       "ticker": "CCJ",
       "sector": "אנרגיה",
       "layer": "Growth",
-      "price": 61.55,
-      "chg_pct": 2.94,
-      "vol_ratio": 1.0,
-      "rsi": 40.1,
-      "w52_pos_pct": 6,
-      "analyst_target": 113.77,
-      "analyst_upside_pct": 84.8,
+      "price": 63.97,
+      "chg_pct": 3.93,
+      "vol_ratio": 0.5,
+      "rsi": 39.1,
+      "w52_pos_pct": 9,
+      "analyst_target": 113.49,
+      "analyst_upside_pct": 77.4,
       "days_to_earnings": null,
       "verdict": null,
       "news": [
@@ -302,42 +315,42 @@ window.DAILY_DATA = {
   "sector_summary": [
     {
       "sector": "AI / Semiconductors",
-      "avg_chg_pct": -3.91,
+      "avg_chg_pct": 0.8,
       "tickers": [
         "NVDA"
       ]
     },
     {
       "sector": "Tech / Cloud / AI",
-      "avg_chg_pct": -1.25,
+      "avg_chg_pct": 0.6,
       "tickers": [
         "MSFT"
       ]
     },
     {
       "sector": "Tech / Search / AI",
-      "avg_chg_pct": -2.02,
+      "avg_chg_pct": 0.54,
       "tickers": [
         "GOOG"
       ]
     },
     {
       "sector": "Social Media / AI",
-      "avg_chg_pct": 3.4,
+      "avg_chg_pct": 3.13,
       "tickers": [
         "META"
       ]
     },
     {
       "sector": "Semiconductors",
-      "avg_chg_pct": -0.07,
+      "avg_chg_pct": 3.82,
       "tickers": [
         "AVGO"
       ]
     },
     {
       "sector": "Memory Chips",
-      "avg_chg_pct": -3.78,
+      "avg_chg_pct": 7.73,
       "tickers": [
         "MU",
         "DRAM"
@@ -345,42 +358,42 @@ window.DAILY_DATA = {
     },
     {
       "sector": "Crypto",
-      "avg_chg_pct": 0.92,
+      "avg_chg_pct": -0.62,
       "tickers": [
         "IBIT"
       ]
     },
     {
       "sector": "Commodities / Gold",
-      "avg_chg_pct": 0.61,
+      "avg_chg_pct": 2.08,
       "tickers": [
         "GLDM"
       ]
     },
     {
       "sector": "Energy / Nuclear",
-      "avg_chg_pct": 0.5,
+      "avg_chg_pct": 1.1,
       "tickers": [
         "VST"
       ]
     },
     {
       "sector": "AI Infrastructure",
-      "avg_chg_pct": 0.57,
+      "avg_chg_pct": 5.7,
       "tickers": [
         "APLD"
       ]
     },
     {
       "sector": "Nuclear Energy",
-      "avg_chg_pct": 1.41,
+      "avg_chg_pct": 7.09,
       "tickers": [
         "OKLO"
       ]
     },
     {
       "sector": "אנרגיה",
-      "avg_chg_pct": 2.94,
+      "avg_chg_pct": 3.93,
       "tickers": [
         "CCJ"
       ]
@@ -389,8 +402,8 @@ window.DAILY_DATA = {
   "insider_alerts": {
     "VST": {
       "buy_val": 1173069.25,
-      "sell_val": 20244575.83,
-      "net": -19071506.58,
+      "sell_val": 17731775.83,
+      "net": -16558706.58,
       "verdict": "נטו מכירה בשוק הפתוח"
     },
     "APLD": {
