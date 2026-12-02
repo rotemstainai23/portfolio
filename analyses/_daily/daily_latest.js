@@ -1,12 +1,12 @@
 window.DAILY_DATA = {
-  "generated": "2026-12-01",
-  "generated_time": "18:22",
-  "market_date": "2026-12-01",
+  "generated": "2026-12-02",
+  "generated_time": "23:37",
+  "market_date": "2026-12-02",
   "has_alerts": false,
   "alert_tickers": [],
   "macro": {
-    "spy_chg_pct": 0.71,
-    "qqq_chg_pct": 1.42,
+    "spy_chg_pct": -0.03,
+    "qqq_chg_pct": -0.56,
     "vix": null
   },
   "holdings": [
@@ -14,27 +14,27 @@ window.DAILY_DATA = {
       "ticker": "NVDA",
       "sector": "AI / Semiconductors",
       "layer": "Growth",
-      "price": 156.54,
-      "chg_pct": 2.62,
-      "vol_ratio": 0.4,
-      "rsi": 44.7,
-      "w52_pos_pct": 27,
+      "price": 151.72,
+      "chg_pct": -3.16,
+      "vol_ratio": 0.5,
+      "rsi": 40.5,
+      "w52_pos_pct": 23,
       "analyst_target": 239.11,
-      "analyst_upside_pct": 52.7,
+      "analyst_upside_pct": 57.6,
       "days_to_earnings": null,
       "verdict": null,
       "news": [
         {
-          "title": "Nvidia's AI empire faces a 2027 stress test as investors question its neocloud customers",
-          "url": "https://finance.yahoo.com/markets/stocks/article/nvidias-ai-empire-faces-a-2027-stress-test-as-investors-question-its-neocloud-customers-181053797.html?.tsrc=rss"
+          "title": "Jensen Huang returns to offense ahead of his Senate testimony",
+          "url": "https://finance.yahoo.com/video/jensen-huang-returns-to-offense-ahead-of-his-senate-testimony-221627119.html?.tsrc=rss"
         },
         {
-          "title": "Ranking the Best \"Magnificent Seven\" Stocks to Buy for 2027. Here's My No. 2 Pick.",
-          "url": "https://www.fool.com/investing/2026/12/01/ranking-the-best-magnificent-seven-stocks-to-buy-for-2027-here-s-my-no-2-pick/?.tsrc=rss"
+          "title": "Rental prices for Nvidia H100 and B200 chips are spiking this year, data shows",
+          "url": "https://finance.yahoo.com/video/rental-prices-for-nvidia-h100-and-b200-chips-are-spiking-this-year-data-shows-220754419.html?.tsrc=rss"
         },
         {
-          "title": "Nvidia: Buy, Sell, or Hold Into 2027?",
-          "url": "https://www.fool.com/investing/2026/12/01/nvidia-buy-sell-or-hold-into-2027/?.tsrc=rss"
+          "title": "Dow Jones Futures Fall As Salesforce Leads Earnings Movers; Nvidia's Huang Faces Senate Hearing",
+          "url": "https://finance.yahoo.com/m/792f8537-62d0-376c-8b8e-64abdfedf94a/dow-jones-futures-fall-as.html?.tsrc=rss"
         }
       ]
     },
@@ -42,55 +42,42 @@ window.DAILY_DATA = {
       "ticker": "MSFT",
       "sector": "Tech / Cloud / AI",
       "layer": "Stability",
-      "price": 475.43,
-      "chg_pct": -2.41,
-      "vol_ratio": 0.6,
-      "rsi": 20.1,
-      "w52_pos_pct": 60,
+      "price": 476.54,
+      "chg_pct": 0.23,
+      "vol_ratio": 0.8,
+      "rsi": 23.9,
+      "w52_pos_pct": 61,
       "analyst_target": 636.18,
-      "analyst_upside_pct": 33.8,
+      "analyst_upside_pct": 33.5,
       "days_to_earnings": null,
       "verdict": null,
-      "news": [
-        {
-          "title": "Jensen Huang faces Congress. Should you still bet on Nvidia?",
-          "url": "https://finance.yahoo.com/video/jensen-huang-faces-congress-should-you-still-bet-on-nvidia-170611407.html?.tsrc=rss"
-        },
-        {
-          "title": "Ranking the Best \"Magnificent Seven\" Stocks to Buy for 2027. Here's My No. 2 Pick.",
-          "url": "https://www.fool.com/investing/2026/12/01/ranking-the-best-magnificent-seven-stocks-to-buy-for-2027-here-s-my-no-2-pick/?.tsrc=rss"
-        },
-        {
-          "title": "Amazon is entering the AI price wars—and taking direct aim at AI giants",
-          "url": "https://www.axios.com/2026/12/01/amazon-ai-price-wars-ergo-open-weight-model#utm_source=yahoo_finance&utm_medium=partner&utm_campaign=subs-partner-yahoo-finance-AI?.tsrc=rss"
-        }
-      ]
+      "news": []
     },
     {
       "ticker": "GOOG",
       "sector": "Tech / Search / AI",
       "layer": "Stability",
-      "price": 296.95,
-      "chg_pct": 1.77,
-      "vol_ratio": 0.5,
-      "rsi": 56.3,
-      "w52_pos_pct": 25,
-      "analyst_target": 389.0,
-      "analyst_upside_pct": 31.0,
+      "price": 288.49,
+      "chg_pct": -2.73,
+      "vol_ratio": 0.8,
+      "rsi": 48.9,
+      "w52_pos_pct": 19,
+      "analyst_target": 389.2,
+      "analyst_upside_pct": 34.9,
       "days_to_earnings": null,
       "verdict": null,
       "news": [
         {
-          "title": "Why is Nvidia stock up while Jensen Huang gets grilled in DC?",
-          "url": "https://finance.yahoo.com/video/why-is-nvidia-stock-up-while-jensen-huang-gets-grilled-in-dc-171334175.html?.tsrc=rss"
+          "title": "Jensen Huang returns to offense ahead of his Senate testimony",
+          "url": "https://finance.yahoo.com/video/jensen-huang-returns-to-offense-ahead-of-his-senate-testimony-221627119.html?.tsrc=rss"
         },
         {
-          "title": "The Cursor Name Is Gone. SpaceX Just Renamed It Grok Build",
-          "url": "https://247wallst.com/investing/2026/12/01/the-cursor-name-is-gone-spacex-just-renamed-it-grok-build/?.tsrc=rss"
+          "title": "Remembering Warren Buffett: Four Decades of Cokes, Quips, and Unshakable Optimism",
+          "url": "https://finance.yahoo.com/m/62e8951a-10f8-3be2-ac9d-dfd02ced7d32/remembering-warren-buffett%3A.html?.tsrc=rss"
         },
         {
-          "title": "AMD Had a Negative November but It’s Up 8% Today: Can the Buyers Get AMD Stock to $600 This Year?",
-          "url": "https://247wallst.com/investing/2026/12/01/amd-had-a-negative-november-but-its-up-8-today-can-the-buyers-get-amd-stock-to-600-this-year/?.tsrc=rss"
+          "title": "Google and Amazon want to move more American jobs abroad",
+          "url": "https://www.thestreet.com/employment/google-amazon-want-to-move-more-american-jobs-abroad-overseas?.tsrc=rss"
         }
       ]
     },
@@ -98,83 +85,57 @@ window.DAILY_DATA = {
       "ticker": "META",
       "sector": "Social Media / AI",
       "layer": "Growth",
-      "price": 650.74,
-      "chg_pct": 2.73,
-      "vol_ratio": 0.4,
-      "rsi": 52.1,
-      "w52_pos_pct": 50,
+      "price": 646.3,
+      "chg_pct": -0.26,
+      "vol_ratio": 0.7,
+      "rsi": 54.2,
+      "w52_pos_pct": 49,
       "analyst_target": 844.26,
-      "analyst_upside_pct": 29.7,
+      "analyst_upside_pct": 30.6,
       "days_to_earnings": null,
       "verdict": null,
-      "news": [
-        {
-          "title": "Meta Has Shed 4% Year-to-Date: Multiple Analysts Predict 50% Gains Within 12 Months",
-          "url": "https://247wallst.com/investing/2026/12/01/meta-has-shed-4-year-to-date-multiple-analysts-predict-50-gains-within-12-months/?.tsrc=rss"
-        },
-        {
-          "title": "Mark Zuckerberg Wants 6 Gigawatts of AMD Chips Which is Why I Can’t Stop Buying the Stock",
-          "url": "https://247wallst.com/investing/2026/12/01/mark-zuckerberg-wants-6-gigawatts-of-amd-chips-which-is-why-i-cant-stop-buying-the-stock/?.tsrc=rss"
-        },
-        {
-          "title": "Early Adoption of Muse AI Assistant Expands Meta Platforms (META) Revenue Beyond Advertising",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/early-adoption-muse-ai-assistant-173633923.html?.tsrc=rss"
-        }
-      ]
+      "news": []
     },
     {
       "ticker": "AVGO",
       "sector": "Semiconductors",
       "layer": "Growth",
-      "price": 344.63,
-      "chg_pct": 6.27,
-      "vol_ratio": 0.4,
-      "rsi": 53.2,
-      "w52_pos_pct": 31,
-      "analyst_target": 522.22,
-      "analyst_upside_pct": 51.5,
-      "days_to_earnings": 8,
+      "price": 340.36,
+      "chg_pct": -0.44,
+      "vol_ratio": 0.5,
+      "rsi": 48.7,
+      "w52_pos_pct": 29,
+      "analyst_target": 521.05,
+      "analyst_upside_pct": 53.1,
+      "days_to_earnings": 7,
       "verdict": null,
-      "news": [
-        {
-          "title": "Jensen Huang faces Congress. Should you still bet on Nvidia?",
-          "url": "https://finance.yahoo.com/video/jensen-huang-faces-congress-should-you-still-bet-on-nvidia-170611407.html?.tsrc=rss"
-        },
-        {
-          "title": "Why Broadcom Stock Rallied Today",
-          "url": "https://www.fool.com/investing/2026/12/01/why-broadcom-stock-rallied-today/?.tsrc=rss"
-        },
-        {
-          "title": "Broadcom Soars 6% on Google Chip Win Call as Bernstein’s Rasgon Says “Broadcom Is Cheap”",
-          "url": "https://www.tikr.com/blog/broadcom-soars-6-on-google-chip-win-call-as-bernsteins-rasgon-says-broadcom-is-cheap?ref=yahoofinance&tlnk=yf-261201-vwg22f2f&.tsrc=rss"
-        }
-      ]
+      "news": []
     },
     {
       "ticker": "MU",
       "sector": "Memory Chips",
       "layer": "Growth",
-      "price": 721.45,
-      "chg_pct": 4.49,
-      "vol_ratio": 0.6,
-      "rsi": 49.7,
+      "price": 719.51,
+      "chg_pct": -1.65,
+      "vol_ratio": 0.8,
+      "rsi": 42.1,
       "w52_pos_pct": 48,
       "analyst_target": 1503.02,
-      "analyst_upside_pct": 108.3,
-      "days_to_earnings": 16,
+      "analyst_upside_pct": 108.9,
+      "days_to_earnings": 15,
       "verdict": null,
       "news": [
         {
-          "title": "Why is Nvidia stock up while Jensen Huang gets grilled in DC?",
-          "url": "https://finance.yahoo.com/video/why-is-nvidia-stock-up-while-jensen-huang-gets-grilled-in-dc-171334175.html?.tsrc=rss"
+          "title": "What Warren Buffett knew that Jensen Huang still doesn't",
+          "url": "https://finance.yahoo.com/video/what-warren-buffett-knew-that-jensen-huang-still-doesnt-154819236.html?.tsrc=rss"
         },
         {
-          "title": "Did The Market Read Micron Stock Right?",
-          "url": "https://www.trefis.com/stock/mu/articles/630149/did-the-market-read-micron-stock-right/2026-12-01?.tsrc=rss"
+          "title": "Micron (MU) Falls More Steeply Than Broader Market: What Investors Need to Know",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/micron-mu-falls-more-steeply-214501082.html?.tsrc=rss"
         },
         {
-          "title": "Sandisk vs. Micron: Which Artificial Intelligence (AI) Memory Stock Would I Buy for 2027?",
-          "url": "https://www.fool.com/investing/2026/12/01/sandisk-vs-micron-which-artificial-intelligence-ai-memory-stock-would-i-buy-for-2027/?.tsrc=rss"
+          "title": "Micron at $730: Buy Now or Wait?",
+          "url": "https://www.fool.com/investing/2026/12/02/micron-at-usd730-buy-now-or-wait/?.tsrc=rss"
         }
       ]
     },
@@ -182,39 +143,26 @@ window.DAILY_DATA = {
       "ticker": "IBIT",
       "sector": "Crypto",
       "layer": "Speculation",
-      "price": 34.17,
-      "chg_pct": 3.78,
-      "vol_ratio": 0.7,
-      "rsi": 24.9,
-      "w52_pos_pct": 8,
+      "price": 33.72,
+      "chg_pct": -1.37,
+      "vol_ratio": 0.5,
+      "rsi": 21.4,
+      "w52_pos_pct": 6,
       "analyst_target": null,
       "analyst_upside_pct": null,
       "days_to_earnings": null,
       "verdict": null,
-      "news": [
-        {
-          "title": "BlackRock Says Bitcoin Holders Keep Swapping Coins For IBIT Shares As Fund Bleeds Cash",
-          "url": "https://stocktwits.com/news-articles/markets/equity/black-rock-says-bitcoin-holders-keep-swapping-coins-for-ibit-shares-as-fund-bleeds-cash/cNP6c1uR9ob?.tsrc=rss"
-        },
-        {
-          "title": "Bitcoin closes its worst month since 2022 as Trump's token sinks",
-          "url": "https://finance.yahoo.com/video/bitcoin-closes-its-worst-month-since-2022-as-trumps-token-sinks-183645687.html?.tsrc=rss"
-        },
-        {
-          "title": "Bitcoin Just Fell Below $60,000. BlackRock’s Bitcoin Income Fund Paid $3.62 a Share Since July, and Its Holders Ended Up Exactly Where IBIT’s Did",
-          "url": "https://247wallst.com/investing/etf/2026/11/30/bitcoin-just-fell-below-60000-blackrocks-bitcoin-income-fund-paid-3-62-a-share-since-july-and-its-holders-ended-up-exactly-where-ibits-did/?.tsrc=rss"
-        }
-      ]
+      "news": []
     },
     {
       "ticker": "GLDM",
       "sector": "Commodities / Gold",
       "layer": "Stability",
-      "price": 71.19,
-      "chg_pct": -0.75,
-      "vol_ratio": 0.8,
-      "rsi": 24.7,
-      "w52_pos_pct": 8,
+      "price": 72.43,
+      "chg_pct": 1.46,
+      "vol_ratio": 0.6,
+      "rsi": 31.0,
+      "w52_pos_pct": 11,
       "analyst_target": null,
       "analyst_upside_pct": null,
       "days_to_earnings": null,
@@ -225,27 +173,27 @@ window.DAILY_DATA = {
       "ticker": "VST",
       "sector": "Energy / Nuclear",
       "layer": "Growth",
-      "price": 130.17,
-      "chg_pct": 2.6,
-      "vol_ratio": 0.3,
-      "rsi": 48.8,
-      "w52_pos_pct": 27,
-      "analyst_target": 197.05,
-      "analyst_upside_pct": 51.4,
+      "price": 134.14,
+      "chg_pct": 2.39,
+      "vol_ratio": 0.5,
+      "rsi": 50.8,
+      "w52_pos_pct": 32,
+      "analyst_target": 197.1,
+      "analyst_upside_pct": 46.9,
       "days_to_earnings": null,
       "verdict": null,
       "news": [
         {
-          "title": "Enphase Energy and Vistra Partner to Expand Whole-Home Battery Access in Texas",
-          "url": "https://finance.yahoo.com/energy/articles/enphase-energy-vistra-partner-expand-130000958.html?.tsrc=rss"
+          "title": "Sector Update: Energy",
+          "url": "https://finance.yahoo.com/energy/articles/sector-energy-182201597.html?.tsrc=rss"
         },
         {
-          "title": "Raised EBITDA Outlook Might Change The Case For Investing In Vistra Stock (VST)",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/raised-ebitda-outlook-might-change-180859932.html?.tsrc=rss"
+          "title": "Vistra and Diamondback partner with KKR unit on $2.3 billion Texas data center",
+          "url": "https://finance.yahoo.com/energy/articles/vistra-diamondback-partner-kkr-unit-163235430.html?.tsrc=rss"
         },
         {
-          "title": "Should Exelon Holders Look At Vistra Instead?",
-          "url": "https://www.trefis.com/stock/exc/articles/629593/should-exelon-holders-look-at-vistra-instead/2026-11-30?.tsrc=rss"
+          "title": "IPPs see power supply hedging, load management as keys to affordability",
+          "url": "https://www.utilitydive.com/news/constellation-nrg-vistra-hedging-load-management-affordability/876131/?.tsrc=rss"
         }
       ]
     },
@@ -253,10 +201,10 @@ window.DAILY_DATA = {
       "ticker": "APLD",
       "sector": "AI Infrastructure",
       "layer": "Speculation",
-      "price": 15.75,
-      "chg_pct": 13.47,
-      "vol_ratio": 0.7,
-      "rsi": 47.0,
+      "price": 15.69,
+      "chg_pct": 2.62,
+      "vol_ratio": 0.8,
+      "rsi": 42.2,
       "w52_pos_pct": 12,
       "analyst_target": 54.31,
       "analyst_upside_pct": null,
@@ -264,16 +212,16 @@ window.DAILY_DATA = {
       "verdict": null,
       "news": [
         {
-          "title": "Applied Digital (APLD) Stock May Look Overvalued Despite Its Huge AI Lease",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/applied-digital-apld-stock-may-171105880.html?.tsrc=rss"
+          "title": "Did Applied Digital's Industry Carry Its Stock?",
+          "url": "https://www.trefis.com/stock/apld/articles/630627/did-applied-digital-s-industry-carry-its-stock/2026-12-02?.tsrc=rss"
         },
         {
-          "title": "Was Applied Digital's Rise The Company Or Its Industry?",
-          "url": "https://www.trefis.com/stock/apld/articles/630109/was-applied-digital-s-rise-the-company-or-its-industry/2026-12-01?.tsrc=rss"
+          "title": "Why Did Applied Digital Stock Move On Tuesday?",
+          "url": "https://www.trefis.com/stock/apld/articles/630653/why-did-applied-digital-stock-move-on-tuesday/2026-12-02?.tsrc=rss"
         },
         {
-          "title": "Nebius Jumps 8% on Multiyear GPU Deal and Expanded Partner Network, IREN Surges 10%; Applied Digital Rallies 9%",
-          "url": "https://247wallst.com/investing/2026/12/01/nebius-jumps-8-on-multiyear-gpu-deal-and-expanded-partner-network-iren-surges-10-applied-digital-rallies-9/?.tsrc=rss"
+          "title": "Applied Digital Soars 10% as Lake Street Calls Its ChronoScale Spin-Off a “Rapidly Scaling Neocloud”",
+          "url": "https://www.tikr.com/blog/applied-digital-soars-10-as-lake-street-calls-its-chronoscale-spin-off-a-rapidly-scaling-neocloud?ref=yahoofinance&tlnk=yf-261201-q2vwhvw4&.tsrc=rss"
         }
       ]
     },
@@ -281,27 +229,27 @@ window.DAILY_DATA = {
       "ticker": "OKLO",
       "sector": "Nuclear Energy",
       "layer": "Speculation",
-      "price": 23.18,
-      "chg_pct": 7.12,
-      "vol_ratio": 0.4,
-      "rsi": 42.8,
-      "w52_pos_pct": 6,
+      "price": 22.68,
+      "chg_pct": -1.65,
+      "vol_ratio": 0.5,
+      "rsi": 37.5,
+      "w52_pos_pct": 5,
       "analyst_target": 55.43,
-      "analyst_upside_pct": 139.1,
+      "analyst_upside_pct": 144.4,
       "days_to_earnings": null,
       "verdict": null,
       "news": [
         {
-          "title": "Oklo and NuScale Power Climb 6%, Energy Fuels Rises 5%: Is the Worst Over for Nuclear Stocks After Losses of Up to 74% This Year?",
-          "url": "https://247wallst.com/investing/2026/11/30/oklo-and-nuscale-power-climb-6-energy-fuels-rises-5-is-the-worst-over-for-nuclear-stocks-after-losses-of-up-to-74-this-year/?.tsrc=rss"
+          "title": "Oklo Soars 19% in a Week, NuScale Up 9%, as Nuclear Stocks Shrug Off BofA’s Target Cuts. Time to Buy?",
+          "url": "https://www.tikr.com/blog/oklo-soars-21-in-a-week-nuscale-up-9-1-as-nuclear-stocks-shrug-off-bofas-target-cuts-time-to-buy?ref=yahoofinance&tlnk=yf-261202-3r672hv5&.tsrc=rss"
         },
         {
-          "title": "Oklo Stock Is Down More Than 70% in 2026, But Guggenheim Analysts Are Pounding the Table",
-          "url": "https://www.barchart.com/story/news/9057548/oklo-stock-is-down-more-than-70-in-2026-but-guggenheim-analysts-are-pounding-the-table?.tsrc=rss"
+          "title": "OKLO, SMR Stocks Slump Overnight After Analyst Slashes Price Targets On The Nuclear Companies",
+          "url": "https://stocktwits.com/news-articles/markets/equity/oklo-smr-stocks-slump-overnight-after-analyst-slashes-price-targets-on-the-nuclear-companies/cN5T3zeR9Ym?.tsrc=rss"
         },
         {
-          "title": "Oklo Wants to Make Nuclear Fuel for Other Companies. Could That Be Its First Real Revenue?",
-          "url": "https://www.fool.com/investing/2026/11/29/oklo-wants-to-make-nuclear-fuel-for-other-companies-could-that-be-its-first-real-revenue/?.tsrc=rss"
+          "title": "Could Oklo Actually Climb 85% After Bank of America Halved Its Target? Or Is BofA Totally Wrong?",
+          "url": "https://www.tikr.com/blog/could-oklo-actually-climb-85-after-bank-of-america-halved-its-target-or-is-bofa-totally-wrong?ref=yahoofinance&tlnk=yf-261202-6qjp4qpv&.tsrc=rss"
         }
       ]
     },
@@ -309,10 +257,10 @@ window.DAILY_DATA = {
       "ticker": "DRAM",
       "sector": "Memory Chips",
       "layer": "Growth",
-      "price": 42.3,
-      "chg_pct": 3.35,
-      "vol_ratio": 0.4,
-      "rsi": 52.4,
+      "price": 41.96,
+      "chg_pct": -2.15,
+      "vol_ratio": 0.7,
+      "rsi": 45.5,
       "w52_pos_pct": 29,
       "analyst_target": null,
       "analyst_upside_pct": null,
@@ -320,16 +268,16 @@ window.DAILY_DATA = {
       "verdict": null,
       "news": [
         {
+          "title": "Beyond the GPU: Themes ETFs Launches DDRX and OPTC, Targeting the Critical Infrastructure Powering AI",
+          "url": "https://finance.yahoo.com/technology/ai/articles/beyond-gpu-themes-etfs-launches-140000629.html?.tsrc=rss"
+        },
+        {
           "title": "Memory Selloff Gives Investors a Shot at Market’s High Flyers",
           "url": "https://finance.yahoo.com/markets/stocks/articles/memory-selloff-gives-investors-shot-100402451.html?.tsrc=rss"
         },
         {
           "title": "Weekly Options Come to the 2X Long DRAM ETF (RAM)",
           "url": "https://finance.yahoo.com/markets/options/articles/weekly-options-come-2x-long-140700952.html?.tsrc=rss"
-        },
-        {
-          "title": "SOXX and DRAM Are Down Between 35.6% and 51.9% From Their Highs. Here’s an Even Better Growth Stock ETF to Buy During the Nasdaq Correction.",
-          "url": "https://www.fool.com/investing/2026/11/22/soxx-and-dram-are-down-between-35-6-and-51-9-from-their-highs-here-s-an-even-better-growth-stock-etf-to-buy-during-the-nasdaq-correction/?.tsrc=rss"
         }
       ]
     },
@@ -337,29 +285,16 @@ window.DAILY_DATA = {
       "ticker": "CCJ",
       "sector": "אנרגיה",
       "layer": "Growth",
-      "price": 66.69,
-      "chg_pct": 1.6,
-      "vol_ratio": 0.4,
-      "rsi": 39.7,
+      "price": 67.22,
+      "chg_pct": 1.04,
+      "vol_ratio": 0.8,
+      "rsi": 37.7,
       "w52_pos_pct": 13,
-      "analyst_target": 113.55,
-      "analyst_upside_pct": 70.3,
+      "analyst_target": 113.86,
+      "analyst_upside_pct": 69.4,
       "days_to_earnings": null,
       "verdict": null,
-      "news": [
-        {
-          "title": "Cameco's Uranium Gross Margins Contract in Q3: Is Recovery in Sight?",
-          "url": "https://finance.yahoo.com/energy/articles/camecos-uranium-gross-margins-contract-153500000.html?.tsrc=rss"
-        },
-        {
-          "title": "Cameco (TSX:CCO) Stock May Be 30% Undervalued Following Uranium Sell Off",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/cameco-tsx-cco-stock-may-141218416.html?.tsrc=rss"
-        },
-        {
-          "title": "What Triggered The Move In Cameco Stock?",
-          "url": "https://www.trefis.com/stock/ccj/articles/628645/what-triggered-the-move-in-cameco-stock/2026-11-25?.tsrc=rss"
-        }
-      ]
+      "news": []
     }
   ],
   "watchlist_triggers": [],
@@ -367,42 +302,42 @@ window.DAILY_DATA = {
   "sector_summary": [
     {
       "sector": "AI / Semiconductors",
-      "avg_chg_pct": 2.62,
+      "avg_chg_pct": -3.16,
       "tickers": [
         "NVDA"
       ]
     },
     {
       "sector": "Tech / Cloud / AI",
-      "avg_chg_pct": -2.41,
+      "avg_chg_pct": 0.23,
       "tickers": [
         "MSFT"
       ]
     },
     {
       "sector": "Tech / Search / AI",
-      "avg_chg_pct": 1.77,
+      "avg_chg_pct": -2.73,
       "tickers": [
         "GOOG"
       ]
     },
     {
       "sector": "Social Media / AI",
-      "avg_chg_pct": 2.73,
+      "avg_chg_pct": -0.26,
       "tickers": [
         "META"
       ]
     },
     {
       "sector": "Semiconductors",
-      "avg_chg_pct": 6.27,
+      "avg_chg_pct": -0.44,
       "tickers": [
         "AVGO"
       ]
     },
     {
       "sector": "Memory Chips",
-      "avg_chg_pct": 3.92,
+      "avg_chg_pct": -1.9,
       "tickers": [
         "MU",
         "DRAM"
@@ -410,42 +345,42 @@ window.DAILY_DATA = {
     },
     {
       "sector": "Crypto",
-      "avg_chg_pct": 3.78,
+      "avg_chg_pct": -1.37,
       "tickers": [
         "IBIT"
       ]
     },
     {
       "sector": "Commodities / Gold",
-      "avg_chg_pct": -0.75,
+      "avg_chg_pct": 1.46,
       "tickers": [
         "GLDM"
       ]
     },
     {
       "sector": "Energy / Nuclear",
-      "avg_chg_pct": 2.6,
+      "avg_chg_pct": 2.39,
       "tickers": [
         "VST"
       ]
     },
     {
       "sector": "AI Infrastructure",
-      "avg_chg_pct": 13.47,
+      "avg_chg_pct": 2.62,
       "tickers": [
         "APLD"
       ]
     },
     {
       "sector": "Nuclear Energy",
-      "avg_chg_pct": 7.12,
+      "avg_chg_pct": -1.65,
       "tickers": [
         "OKLO"
       ]
     },
     {
       "sector": "אנרגיה",
-      "avg_chg_pct": 1.6,
+      "avg_chg_pct": 1.04,
       "tickers": [
         "CCJ"
       ]
@@ -459,9 +394,9 @@ window.DAILY_DATA = {
       "verdict": "נטו מכירה בשוק הפתוח"
     },
     "APLD": {
-      "buy_val": 7632936.12,
+      "buy_val": 2250736.12,
       "sell_val": 1172812.5,
-      "net": 6460123.62,
+      "net": 1077923.62,
       "verdict": "נטו קנייה בשוק הפתוח"
     }
   }
