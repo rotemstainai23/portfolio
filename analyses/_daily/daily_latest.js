@@ -1,12 +1,12 @@
 window.DAILY_DATA = {
-  "generated": "2026-12-02",
-  "generated_time": "23:37",
-  "market_date": "2026-12-02",
+  "generated": "2026-12-04",
+  "generated_time": "02:43",
+  "market_date": "2026-12-04",
   "has_alerts": false,
   "alert_tickers": [],
   "macro": {
-    "spy_chg_pct": -0.03,
-    "qqq_chg_pct": -0.56,
+    "spy_chg_pct": 0.04,
+    "qqq_chg_pct": 0.89,
     "vix": null
   },
   "holdings": [
@@ -14,100 +14,100 @@ window.DAILY_DATA = {
       "ticker": "NVDA",
       "sector": "AI / Semiconductors",
       "layer": "Growth",
-      "price": 151.72,
-      "chg_pct": -3.16,
-      "vol_ratio": 0.5,
-      "rsi": 40.5,
-      "w52_pos_pct": 23,
+      "price": 150.57,
+      "chg_pct": -0.76,
+      "vol_ratio": 0.7,
+      "rsi": 42.9,
+      "w52_pos_pct": 22,
       "analyst_target": 239.11,
-      "analyst_upside_pct": 57.6,
+      "analyst_upside_pct": 58.8,
       "days_to_earnings": null,
       "verdict": null,
-      "news": [
-        {
-          "title": "Jensen Huang returns to offense ahead of his Senate testimony",
-          "url": "https://finance.yahoo.com/video/jensen-huang-returns-to-offense-ahead-of-his-senate-testimony-221627119.html?.tsrc=rss"
-        },
-        {
-          "title": "Rental prices for Nvidia H100 and B200 chips are spiking this year, data shows",
-          "url": "https://finance.yahoo.com/video/rental-prices-for-nvidia-h100-and-b200-chips-are-spiking-this-year-data-shows-220754419.html?.tsrc=rss"
-        },
-        {
-          "title": "Dow Jones Futures Fall As Salesforce Leads Earnings Movers; Nvidia's Huang Faces Senate Hearing",
-          "url": "https://finance.yahoo.com/m/792f8537-62d0-376c-8b8e-64abdfedf94a/dow-jones-futures-fall-as.html?.tsrc=rss"
-        }
-      ]
+      "news": []
     },
     {
       "ticker": "MSFT",
       "sector": "Tech / Cloud / AI",
       "layer": "Stability",
-      "price": 476.54,
-      "chg_pct": 0.23,
-      "vol_ratio": 0.8,
-      "rsi": 23.9,
-      "w52_pos_pct": 61,
+      "price": 467.11,
+      "chg_pct": -1.98,
+      "vol_ratio": 0.7,
+      "rsi": 19.9,
+      "w52_pos_pct": 56,
       "analyst_target": 636.18,
-      "analyst_upside_pct": 33.5,
+      "analyst_upside_pct": 36.2,
       "days_to_earnings": null,
       "verdict": null,
-      "news": []
+      "news": [
+        {
+          "title": "Michael Burry Can’t Find A Price To Buy Oracle, Calls It A Potential ‘WorldCom’ — MSFT Tops His Cloud Picks Ahead Of AMZN, META, GOOG",
+          "url": "https://stocktwits.com/news-articles/markets/equity/michael-burry-cant-find-price-buy-oracle-potential-worldcom-msft-tops-cloud-picks-amzn-meta-goog/cN540uNR9Az?.tsrc=rss"
+        },
+        {
+          "title": "SendTech Launches Three Free Email Deliverability Tools to Test Inbox Placement Across Google and Microsoft",
+          "url": "https://finance.yahoo.com/technology/articles/sendtech-launches-three-free-email-231200769.html?.tsrc=rss"
+        },
+        {
+          "title": "Microsoft Just Dropped 10% in a Month. Is It Time to Sell, or Load Up?",
+          "url": "https://www.tikr.com/blog/microsoft-just-dropped-10-in-a-month-is-it-time-to-sell-or-load-up?ref=yahoofinance&tlnk=yf-261203-9r3cv8p9&.tsrc=rss"
+        }
+      ]
     },
     {
       "ticker": "GOOG",
       "sector": "Tech / Search / AI",
       "layer": "Stability",
-      "price": 288.49,
-      "chg_pct": -2.73,
-      "vol_ratio": 0.8,
-      "rsi": 48.9,
+      "price": 287.74,
+      "chg_pct": -0.26,
+      "vol_ratio": 0.6,
+      "rsi": 45.9,
       "w52_pos_pct": 19,
       "analyst_target": 389.2,
-      "analyst_upside_pct": 34.9,
-      "days_to_earnings": null,
-      "verdict": null,
-      "news": [
-        {
-          "title": "Jensen Huang returns to offense ahead of his Senate testimony",
-          "url": "https://finance.yahoo.com/video/jensen-huang-returns-to-offense-ahead-of-his-senate-testimony-221627119.html?.tsrc=rss"
-        },
-        {
-          "title": "Remembering Warren Buffett: Four Decades of Cokes, Quips, and Unshakable Optimism",
-          "url": "https://finance.yahoo.com/m/62e8951a-10f8-3be2-ac9d-dfd02ced7d32/remembering-warren-buffett%3A.html?.tsrc=rss"
-        },
-        {
-          "title": "Google and Amazon want to move more American jobs abroad",
-          "url": "https://www.thestreet.com/employment/google-amazon-want-to-move-more-american-jobs-abroad-overseas?.tsrc=rss"
-        }
-      ]
-    },
-    {
-      "ticker": "META",
-      "sector": "Social Media / AI",
-      "layer": "Growth",
-      "price": 646.3,
-      "chg_pct": -0.26,
-      "vol_ratio": 0.7,
-      "rsi": 54.2,
-      "w52_pos_pct": 49,
-      "analyst_target": 844.26,
-      "analyst_upside_pct": 30.6,
+      "analyst_upside_pct": 35.3,
       "days_to_earnings": null,
       "verdict": null,
       "news": []
     },
     {
+      "ticker": "META",
+      "sector": "Social Media / AI",
+      "layer": "Growth",
+      "price": 627.51,
+      "chg_pct": -2.91,
+      "vol_ratio": 0.6,
+      "rsi": 50.9,
+      "w52_pos_pct": 41,
+      "analyst_target": 844.26,
+      "analyst_upside_pct": 34.5,
+      "days_to_earnings": null,
+      "verdict": null,
+      "news": [
+        {
+          "title": "Nvidia admits its chips reach China: What that costs shareholders",
+          "url": "https://finance.yahoo.com/video/nvidia-admits-its-chips-reach-china-what-that-costs-shareholders-221302172.html?.tsrc=rss"
+        },
+        {
+          "title": "Jensen's rough Senate hearing: What it means for Nvidia stock",
+          "url": "https://finance.yahoo.com/video/jensens-rough-senate-hearing-what-it-means-for-nvidia-stock-201123330.html?.tsrc=rss"
+        },
+        {
+          "title": "Michael Burry Can’t Find A Price To Buy Oracle, Calls It A Potential ‘WorldCom’ — MSFT Tops His Cloud Picks Ahead Of AMZN, META, GOOG",
+          "url": "https://stocktwits.com/news-articles/markets/equity/michael-burry-cant-find-price-buy-oracle-potential-worldcom-msft-tops-cloud-picks-amzn-meta-goog/cN540uNR9Az?.tsrc=rss"
+        }
+      ]
+    },
+    {
       "ticker": "AVGO",
       "sector": "Semiconductors",
       "layer": "Growth",
-      "price": 340.36,
-      "chg_pct": -0.44,
+      "price": 344.08,
+      "chg_pct": 1.09,
       "vol_ratio": 0.5,
-      "rsi": 48.7,
-      "w52_pos_pct": 29,
-      "analyst_target": 521.05,
-      "analyst_upside_pct": 53.1,
-      "days_to_earnings": 7,
+      "rsi": 44.0,
+      "w52_pos_pct": 30,
+      "analyst_target": 519.17,
+      "analyst_upside_pct": 50.9,
+      "days_to_earnings": 5,
       "verdict": null,
       "news": []
     },
@@ -115,27 +115,27 @@ window.DAILY_DATA = {
       "ticker": "MU",
       "sector": "Memory Chips",
       "layer": "Growth",
-      "price": 719.51,
-      "chg_pct": -1.65,
-      "vol_ratio": 0.8,
-      "rsi": 42.1,
-      "w52_pos_pct": 48,
-      "analyst_target": 1503.02,
-      "analyst_upside_pct": 108.9,
-      "days_to_earnings": 15,
+      "price": 761.1,
+      "chg_pct": 5.78,
+      "vol_ratio": 0.9,
+      "rsi": 46.9,
+      "w52_pos_pct": 52,
+      "analyst_target": 1499.69,
+      "analyst_upside_pct": 97.0,
+      "days_to_earnings": 13,
       "verdict": null,
       "news": [
         {
-          "title": "What Warren Buffett knew that Jensen Huang still doesn't",
-          "url": "https://finance.yahoo.com/video/what-warren-buffett-knew-that-jensen-huang-still-doesnt-154819236.html?.tsrc=rss"
+          "title": "Elon Musk’s Tesla chip cut sends major signal on Micron stock",
+          "url": "https://www.thestreet.com/investing/stocks/elon-musk-tesla-chip-cut-micron-stock?.tsrc=rss"
         },
         {
-          "title": "Micron (MU) Falls More Steeply Than Broader Market: What Investors Need to Know",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/micron-mu-falls-more-steeply-214501082.html?.tsrc=rss"
+          "title": "Micron (MU): Is Wall Street Underestimating the AI Memory Supercycle?",
+          "url": "https://finance.yahoo.com/technology/ai/articles/micron-mu-wall-street-underestimating-230822562.html?.tsrc=rss"
         },
         {
-          "title": "Micron at $730: Buy Now or Wait?",
-          "url": "https://www.fool.com/investing/2026/12/02/micron-at-usd730-buy-now-or-wait/?.tsrc=rss"
+          "title": "NVDA, MU: Why BofA Sees No Slowdown in Chip Demand",
+          "url": "https://finance.yahoo.com/technology/articles/nvda-mu-why-bofa-sees-213633608.html?.tsrc=rss"
         }
       ]
     },
@@ -143,74 +143,91 @@ window.DAILY_DATA = {
       "ticker": "IBIT",
       "sector": "Crypto",
       "layer": "Speculation",
-      "price": 33.72,
-      "chg_pct": -1.37,
-      "vol_ratio": 0.5,
-      "rsi": 21.4,
-      "w52_pos_pct": 6,
+      "price": 29.67,
+      "chg_pct": -12.01,
+      "vol_ratio": 5.0,
+      "rsi": 18.7,
+      "w52_pos_pct": 3,
       "analyst_target": null,
       "analyst_upside_pct": null,
       "days_to_earnings": null,
       "verdict": null,
-      "news": []
+      "news": [
+        {
+          "title": "BlackRock Says Bitcoin Holders Keep Swapping Coins For IBIT Shares As Fund Bleeds Cash",
+          "url": "https://stocktwits.com/news-articles/markets/equity/black-rock-says-bitcoin-holders-keep-swapping-coins-for-ibit-shares-as-fund-bleeds-cash/cNP6c1uR9ob?.tsrc=rss"
+        },
+        {
+          "title": "Bitcoin closes its worst month since 2022 as Trump's token sinks",
+          "url": "https://finance.yahoo.com/video/bitcoin-closes-its-worst-month-since-2022-as-trumps-token-sinks-183645687.html?.tsrc=rss"
+        },
+        {
+          "title": "Bitcoin Just Fell Below $60,000. BlackRock’s Bitcoin Income Fund Paid $3.62 a Share Since July, and Its Holders Ended Up Exactly Where IBIT’s Did",
+          "url": "https://247wallst.com/investing/etf/2026/11/30/bitcoin-just-fell-below-60000-blackrocks-bitcoin-income-fund-paid-3-62-a-share-since-july-and-its-holders-ended-up-exactly-where-ibits-did/?.tsrc=rss"
+        }
+      ]
     },
     {
       "ticker": "GLDM",
       "sector": "Commodities / Gold",
       "layer": "Stability",
-      "price": 72.43,
-      "chg_pct": 1.46,
-      "vol_ratio": 0.6,
-      "rsi": 31.0,
-      "w52_pos_pct": 11,
+      "price": 73.99,
+      "chg_pct": 2.15,
+      "vol_ratio": 1.0,
+      "rsi": 41.9,
+      "w52_pos_pct": 15,
       "analyst_target": null,
       "analyst_upside_pct": null,
       "days_to_earnings": null,
       "verdict": null,
-      "news": []
+      "news": [
+        {
+          "title": "Here's Why Long-Term Investors Shouldn't Overlook Gold ETFs",
+          "url": "https://finance.yahoo.com/markets/commodities/articles/heres-why-long-term-investors-141200018.html?.tsrc=rss"
+        },
+        {
+          "title": "Gold ETFs to Watch Amid Fed Rate Hike & Oil Risks",
+          "url": "https://finance.yahoo.com/markets/commodities/articles/gold-etfs-watch-amid-fed-142100738.html?.tsrc=rss"
+        },
+        {
+          "title": "Forget GLD. Investors Sent $500 Million to the Cheaper SPDR Gold Fund",
+          "url": "https://247wallst.com/investing/etf/2026/10/19/forget-gld-investors-sent-500-million-to-the-cheaper-spdr-gold-fund/?.tsrc=rss"
+        }
+      ]
     },
     {
       "ticker": "VST",
       "sector": "Energy / Nuclear",
       "layer": "Growth",
-      "price": 134.14,
-      "chg_pct": 2.39,
+      "price": 133.72,
+      "chg_pct": -0.31,
       "vol_ratio": 0.5,
-      "rsi": 50.8,
+      "rsi": 49.1,
       "w52_pos_pct": 32,
-      "analyst_target": 197.1,
-      "analyst_upside_pct": 46.9,
+      "analyst_target": 197.4,
+      "analyst_upside_pct": 47.6,
       "days_to_earnings": null,
       "verdict": null,
-      "news": [
-        {
-          "title": "Sector Update: Energy",
-          "url": "https://finance.yahoo.com/energy/articles/sector-energy-182201597.html?.tsrc=rss"
-        },
-        {
-          "title": "Vistra and Diamondback partner with KKR unit on $2.3 billion Texas data center",
-          "url": "https://finance.yahoo.com/energy/articles/vistra-diamondback-partner-kkr-unit-163235430.html?.tsrc=rss"
-        },
-        {
-          "title": "IPPs see power supply hedging, load management as keys to affordability",
-          "url": "https://www.utilitydive.com/news/constellation-nrg-vistra-hedging-load-management-affordability/876131/?.tsrc=rss"
-        }
-      ]
+      "news": []
     },
     {
       "ticker": "APLD",
       "sector": "AI Infrastructure",
       "layer": "Speculation",
-      "price": 15.69,
-      "chg_pct": 2.62,
-      "vol_ratio": 0.8,
-      "rsi": 42.2,
-      "w52_pos_pct": 12,
+      "price": 16.17,
+      "chg_pct": 3.06,
+      "vol_ratio": 0.9,
+      "rsi": 47.2,
+      "w52_pos_pct": 13,
       "analyst_target": 54.31,
       "analyst_upside_pct": null,
       "days_to_earnings": null,
       "verdict": null,
       "news": [
+        {
+          "title": "What Put Applied Digital Ahead Of Its Industry?",
+          "url": "https://www.trefis.com/stock/apld/articles/631013/what-put-applied-digital-ahead-of-its-industry/2026-12-03?.tsrc=rss"
+        },
         {
           "title": "Did Applied Digital's Industry Carry Its Stock?",
           "url": "https://www.trefis.com/stock/apld/articles/630627/did-applied-digital-s-industry-carry-its-stock/2026-12-02?.tsrc=rss"
@@ -218,10 +235,6 @@ window.DAILY_DATA = {
         {
           "title": "Why Did Applied Digital Stock Move On Tuesday?",
           "url": "https://www.trefis.com/stock/apld/articles/630653/why-did-applied-digital-stock-move-on-tuesday/2026-12-02?.tsrc=rss"
-        },
-        {
-          "title": "Applied Digital Soars 10% as Lake Street Calls Its ChronoScale Spin-Off a “Rapidly Scaling Neocloud”",
-          "url": "https://www.tikr.com/blog/applied-digital-soars-10-as-lake-street-calls-its-chronoscale-spin-off-a-rapidly-scaling-neocloud?ref=yahoofinance&tlnk=yf-261201-q2vwhvw4&.tsrc=rss"
         }
       ]
     },
@@ -229,39 +242,26 @@ window.DAILY_DATA = {
       "ticker": "OKLO",
       "sector": "Nuclear Energy",
       "layer": "Speculation",
-      "price": 22.68,
-      "chg_pct": -1.65,
-      "vol_ratio": 0.5,
-      "rsi": 37.5,
-      "w52_pos_pct": 5,
+      "price": 22.72,
+      "chg_pct": 0.18,
+      "vol_ratio": 0.6,
+      "rsi": 42.4,
+      "w52_pos_pct": 6,
       "analyst_target": 55.43,
-      "analyst_upside_pct": 144.4,
+      "analyst_upside_pct": 144.0,
       "days_to_earnings": null,
       "verdict": null,
-      "news": [
-        {
-          "title": "Oklo Soars 19% in a Week, NuScale Up 9%, as Nuclear Stocks Shrug Off BofA’s Target Cuts. Time to Buy?",
-          "url": "https://www.tikr.com/blog/oklo-soars-21-in-a-week-nuscale-up-9-1-as-nuclear-stocks-shrug-off-bofas-target-cuts-time-to-buy?ref=yahoofinance&tlnk=yf-261202-3r672hv5&.tsrc=rss"
-        },
-        {
-          "title": "OKLO, SMR Stocks Slump Overnight After Analyst Slashes Price Targets On The Nuclear Companies",
-          "url": "https://stocktwits.com/news-articles/markets/equity/oklo-smr-stocks-slump-overnight-after-analyst-slashes-price-targets-on-the-nuclear-companies/cN5T3zeR9Ym?.tsrc=rss"
-        },
-        {
-          "title": "Could Oklo Actually Climb 85% After Bank of America Halved Its Target? Or Is BofA Totally Wrong?",
-          "url": "https://www.tikr.com/blog/could-oklo-actually-climb-85-after-bank-of-america-halved-its-target-or-is-bofa-totally-wrong?ref=yahoofinance&tlnk=yf-261202-6qjp4qpv&.tsrc=rss"
-        }
-      ]
+      "news": []
     },
     {
       "ticker": "DRAM",
       "sector": "Memory Chips",
       "layer": "Growth",
-      "price": 41.96,
-      "chg_pct": -2.15,
-      "vol_ratio": 0.7,
-      "rsi": 45.5,
-      "w52_pos_pct": 29,
+      "price": 44.57,
+      "chg_pct": 6.22,
+      "vol_ratio": 0.9,
+      "rsi": 51.4,
+      "w52_pos_pct": 33,
       "analyst_target": null,
       "analyst_upside_pct": null,
       "days_to_earnings": null,
@@ -285,13 +285,13 @@ window.DAILY_DATA = {
       "ticker": "CCJ",
       "sector": "אנרגיה",
       "layer": "Growth",
-      "price": 67.22,
-      "chg_pct": 1.04,
-      "vol_ratio": 0.8,
-      "rsi": 37.7,
-      "w52_pos_pct": 13,
-      "analyst_target": 113.86,
-      "analyst_upside_pct": 69.4,
+      "price": 68.07,
+      "chg_pct": 1.26,
+      "vol_ratio": 0.7,
+      "rsi": 43.2,
+      "w52_pos_pct": 14,
+      "analyst_target": 113.6,
+      "analyst_upside_pct": 66.9,
       "days_to_earnings": null,
       "verdict": null,
       "news": []
@@ -302,42 +302,42 @@ window.DAILY_DATA = {
   "sector_summary": [
     {
       "sector": "AI / Semiconductors",
-      "avg_chg_pct": -3.16,
+      "avg_chg_pct": -0.76,
       "tickers": [
         "NVDA"
       ]
     },
     {
       "sector": "Tech / Cloud / AI",
-      "avg_chg_pct": 0.23,
+      "avg_chg_pct": -1.98,
       "tickers": [
         "MSFT"
       ]
     },
     {
       "sector": "Tech / Search / AI",
-      "avg_chg_pct": -2.73,
+      "avg_chg_pct": -0.26,
       "tickers": [
         "GOOG"
       ]
     },
     {
       "sector": "Social Media / AI",
-      "avg_chg_pct": -0.26,
+      "avg_chg_pct": -2.91,
       "tickers": [
         "META"
       ]
     },
     {
       "sector": "Semiconductors",
-      "avg_chg_pct": -0.44,
+      "avg_chg_pct": 1.09,
       "tickers": [
         "AVGO"
       ]
     },
     {
       "sector": "Memory Chips",
-      "avg_chg_pct": -1.9,
+      "avg_chg_pct": 6.0,
       "tickers": [
         "MU",
         "DRAM"
@@ -345,42 +345,42 @@ window.DAILY_DATA = {
     },
     {
       "sector": "Crypto",
-      "avg_chg_pct": -1.37,
+      "avg_chg_pct": -12.01,
       "tickers": [
         "IBIT"
       ]
     },
     {
       "sector": "Commodities / Gold",
-      "avg_chg_pct": 1.46,
+      "avg_chg_pct": 2.15,
       "tickers": [
         "GLDM"
       ]
     },
     {
       "sector": "Energy / Nuclear",
-      "avg_chg_pct": 2.39,
+      "avg_chg_pct": -0.31,
       "tickers": [
         "VST"
       ]
     },
     {
       "sector": "AI Infrastructure",
-      "avg_chg_pct": 2.62,
+      "avg_chg_pct": 3.06,
       "tickers": [
         "APLD"
       ]
     },
     {
       "sector": "Nuclear Energy",
-      "avg_chg_pct": -1.65,
+      "avg_chg_pct": 0.18,
       "tickers": [
         "OKLO"
       ]
     },
     {
       "sector": "אנרגיה",
-      "avg_chg_pct": 1.04,
+      "avg_chg_pct": 1.26,
       "tickers": [
         "CCJ"
       ]
