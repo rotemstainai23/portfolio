@@ -1,12 +1,12 @@
 window.DAILY_DATA = {
-  "generated": "2026-12-08",
-  "generated_time": "12:38",
-  "market_date": "2026-12-08",
+  "generated": "2026-12-09",
+  "generated_time": "13:58",
+  "market_date": "2026-12-09",
   "has_alerts": false,
   "alert_tickers": [],
   "macro": {
-    "spy_chg_pct": -0.95,
-    "qqq_chg_pct": -1.57,
+    "spy_chg_pct": 0.45,
+    "qqq_chg_pct": 0.86,
     "vix": null
   },
   "holdings": [
@@ -14,55 +14,42 @@ window.DAILY_DATA = {
       "ticker": "NVDA",
       "sector": "AI / Semiconductors",
       "layer": "Growth",
-      "price": 130.87,
-      "chg_pct": -5.72,
-      "vol_ratio": 0.8,
-      "rsi": 39.4,
+      "price": 129.86,
+      "chg_pct": -0.77,
+      "vol_ratio": 0.6,
+      "rsi": 39.3,
       "w52_pos_pct": 5,
       "analyst_target": 236.59,
-      "analyst_upside_pct": 80.8,
+      "analyst_upside_pct": 82.2,
       "days_to_earnings": null,
       "verdict": null,
-      "news": [
-        {
-          "title": "Will Nvidia Stock Plunge Below $100 in 2027? History Says There's a Clear Answer.",
-          "url": "https://www.fool.com/investing/2026/12/08/will-nvidia-stock-plunge-below-100-in-2027-history-says-theres-a-clear-answer/?.tsrc=rss"
-        },
-        {
-          "title": "Dow Jones Futures Rise After Nasdaq Nears Bearish Signal; Tesla, Nvidia, Anthropic, CrowdStrike Lead Big Losers",
-          "url": "https://finance.yahoo.com/m/0e6c2df4-708f-335d-98a2-48117c99fe09/dow-jones-futures-rise-after.html?.tsrc=rss"
-        },
-        {
-          "title": "Nvidia Just Lost Its Top-3 Spot. Microsoft Passed It in Market Cap",
-          "url": "https://247wallst.com/investing/2026/12/08/nvidia-just-lost-its-top-3-spot-microsoft-passed-it-in-market-cap/?.tsrc=rss"
-        }
-      ]
+      "news": []
     },
     {
       "ticker": "MSFT",
       "sector": "Tech / Cloud / AI",
       "layer": "Stability",
-      "price": 458.57,
-      "chg_pct": 1.9,
-      "vol_ratio": 0.8,
-      "rsi": 23.4,
-      "w52_pos_pct": 52,
-      "analyst_target": 636.18,
-      "analyst_upside_pct": 38.7,
+      "price": 476.88,
+      "chg_pct": 3.99,
+      "vol_ratio": 1.0,
+      "rsi": 37.6,
+      "w52_pos_pct": 61,
+      "analyst_target": 636.55,
+      "analyst_upside_pct": 33.5,
       "days_to_earnings": null,
       "verdict": null,
       "news": [
         {
-          "title": "Amazon, Microsoft Must Loosen Cloud Exit Terms in Europe",
-          "url": "https://finance.yahoo.com/technology/articles/amazon-microsoft-must-loosen-cloud-122223814.html?.tsrc=rss"
+          "title": "Microsoft's new workplace reality: Give 1,000% or take a buyout",
+          "url": "https://finance.yahoo.com/markets/article/microsofts-new-workplace-reality-give-1000-or-take-a-buyout-124944770.html?.tsrc=rss"
         },
         {
-          "title": "Nvidia Just Lost Its Top-3 Spot. Microsoft Passed It in Market Cap",
-          "url": "https://247wallst.com/investing/2026/12/08/nvidia-just-lost-its-top-3-spot-microsoft-passed-it-in-market-cap/?.tsrc=rss"
+          "title": "Big Tech AI spending on track to top $1 trillion, rivaling dot-com telecom boom: Chart of the Day",
+          "url": "https://finance.yahoo.com/markets/article/big-tech-ai-spending-on-track-to-top-1-trillion-rivaling-dot-com-telecom-boom-chart-of-the-day-110000293.html?.tsrc=rss"
         },
         {
-          "title": "Nvidia, Microsoft, OpenAI and Notion form AI agent data-sharing group",
-          "url": "https://www.verdict.co.uk/nvidia-microsoft-openai-notion-data-sharing-group/?.tsrc=rss"
+          "title": "Nvidia’s Stumble Created an AI Leadership Void—Anthropic Just Raised $107 Billion to Fill It",
+          "url": "https://247wallst.com/investing/2026/12/09/nvidias-stumble-created-an-ai-leadership-void-anthropic-just-raised-107-billion-to-fill-it/?.tsrc=rss"
         }
       ]
     },
@@ -70,13 +57,13 @@ window.DAILY_DATA = {
       "ticker": "GOOG",
       "sector": "Tech / Search / AI",
       "layer": "Stability",
-      "price": 283.98,
-      "chg_pct": 0.79,
-      "vol_ratio": 0.7,
-      "rsi": 51.6,
-      "w52_pos_pct": 16,
+      "price": 280.06,
+      "chg_pct": -1.38,
+      "vol_ratio": 0.8,
+      "rsi": 51.4,
+      "w52_pos_pct": 13,
       "analyst_target": 389.2,
-      "analyst_upside_pct": 37.1,
+      "analyst_upside_pct": 39.0,
       "days_to_earnings": null,
       "verdict": null,
       "news": []
@@ -85,27 +72,27 @@ window.DAILY_DATA = {
       "ticker": "META",
       "sector": "Social Media / AI",
       "layer": "Growth",
-      "price": 650.6,
-      "chg_pct": 3.98,
+      "price": 660.62,
+      "chg_pct": 1.54,
       "vol_ratio": 1.1,
-      "rsi": 55.6,
-      "w52_pos_pct": 50,
-      "analyst_target": 844.26,
-      "analyst_upside_pct": 29.8,
+      "rsi": 59.6,
+      "w52_pos_pct": 54,
+      "analyst_target": 842.92,
+      "analyst_upside_pct": 27.6,
       "days_to_earnings": null,
       "verdict": null,
       "news": [
         {
-          "title": "Why Meta stock is beating Apple, Amazon, and Google as investors rethink the AI trade",
-          "url": "https://finance.yahoo.com/markets/article/why-meta-stock-is-beating-apple-amazon-and-google-as-investors-rethink-the-ai-trade-122608322.html?.tsrc=rss"
+          "title": "Ollie's: 3 Key Takeaways for Long-Term Investors",
+          "url": "https://www.fool.com/earnings/takeaways/2026/12/09/ollies-3-key-takeaways-for-long-term-investors/?.tsrc=rss"
         },
         {
-          "title": "Wall Street is sorting the AI trade by who can pay for it",
-          "url": "https://finance.yahoo.com/video/wall-street-is-sorting-the-ai-trade-by-who-can-pay-for-it-222210093.html?.tsrc=rss"
+          "title": "Meta Up 6%, Chipmakers Down 4%. AI Spending Slowing?",
+          "url": "https://www.trefis.com/stock/meta/articles/632283/meta-up-6-chipmakers-down-4-ai-spending-slowing/2026-12-09?.tsrc=rss"
         },
         {
-          "title": "New York City Tops Judicial Hellholes® List as Courts Target AI, Social Media and Groceries",
-          "url": "https://finance.yahoo.com/economy/policy/articles/york-city-tops-judicial-hellholes-110500098.html?.tsrc=rss"
+          "title": "Update: Meta Platforms Loses EU Court Challenge to Ban on Behavioral Advertising",
+          "url": "https://finance.yahoo.com/media-advertising/articles/meta-platforms-loses-eu-court-103012372.html?.tsrc=rss"
         }
       ]
     },
@@ -113,55 +100,42 @@ window.DAILY_DATA = {
       "ticker": "AVGO",
       "sector": "Semiconductors",
       "layer": "Growth",
-      "price": 310.22,
-      "chg_pct": -2.19,
-      "vol_ratio": 0.7,
-      "rsi": 43.3,
-      "w52_pos_pct": 15,
+      "price": 312.04,
+      "chg_pct": 0.59,
+      "vol_ratio": 0.8,
+      "rsi": 41.1,
+      "w52_pos_pct": 16,
       "analyst_target": 516.62,
-      "analyst_upside_pct": 66.5,
-      "days_to_earnings": 1,
+      "analyst_upside_pct": 65.6,
+      "days_to_earnings": 0,
       "verdict": null,
-      "news": [
-        {
-          "title": "Stock Futures Rebound As Investors Eye Fed Meeting — NVDA, AVGO, MU, TSLA In Focus",
-          "url": "https://stocktwits.com/news-articles/markets/equity/stock-futures-rebound-as-investors-eye-fed-meeting-nvda-avgo-mu-tsla-in-focus/cN50VvZR9H4?.tsrc=rss"
-        },
-        {
-          "title": "HSBC Sees Year-End Stock Market Rally After Nvidia, Broadcom and Micron Sell-Off",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/hsbc-sees-end-stock-market-111902177.html?.tsrc=rss"
-        },
-        {
-          "title": "Broadcom Q4 Preview: Analysts Expect Nearly Double Sales And Profit — But Will The Stock Shake Off AI Industry Weakness?",
-          "url": "https://stocktwits.com/news-articles/markets/equity/broadcom-q4-preview-analysts-expect-nearly-double-sales-and-profit-but-will-the-stock-shake-off-ai-industry-weakness/cN501f5R9ux?.tsrc=rss"
-        }
-      ]
+      "news": []
     },
     {
       "ticker": "MU",
       "sector": "Memory Chips",
       "layer": "Growth",
-      "price": 678.12,
-      "chg_pct": -6.73,
-      "vol_ratio": 0.8,
-      "rsi": 46.7,
-      "w52_pos_pct": 44,
-      "analyst_target": 1472.8,
-      "analyst_upside_pct": 117.2,
-      "days_to_earnings": 9,
+      "price": 665.15,
+      "chg_pct": -1.91,
+      "vol_ratio": 0.7,
+      "rsi": 46.2,
+      "w52_pos_pct": 43,
+      "analyst_target": 1450.58,
+      "analyst_upside_pct": 118.1,
+      "days_to_earnings": 8,
       "verdict": null,
       "news": [
         {
-          "title": "One of Micron's biggest bulls just slashed his price target by 33%. Wall Street is losing faith in the AI chip star",
-          "url": "https://finance.yahoo.com/markets/stocks/article/one-of-microns-biggest-bulls-just-slashed-his-price-target-by-33-wall-street-is-losing-faith-in-the-ai-chip-star-110329281.html?.tsrc=rss"
+          "title": "Jim Cramer’s Club Bought Micron a Day Before Its $35 Billion Buyback Could Start",
+          "url": "https://247wallst.com/investing/2026/12/09/jim-cramers-club-bought-micron-a-day-before-its-35-billion-buyback-could-start/?.tsrc=rss"
         },
         {
-          "title": "Nvidia Is Now 2026’s Worst Chip Stock While Micron Races Ahead. Nvidia’s Earnings Don’t Explain Its Fall",
-          "url": "https://www.tikr.com/blog/nvidia-is-now-2026s-worst-chip-stock-while-micron-races-ahead-nvidias-earnings-dont-explain-its-fall?ref=yahoofinance&tlnk=yf-261208-mvf88f32&.tsrc=rss"
+          "title": "Micron’s CEO: “Micron Is in the Strongest Position It’s Ever Been In.” Its December 17 Report Has to Prove It",
+          "url": "https://www.tikr.com/blog/microns-ceo-micron-is-in-the-strongest-position-its-ever-been-in-its-december-17-report-has-to-prove-it?ref=yahoofinance&tlnk=yf-261209-2p5p4xf7&.tsrc=rss"
         },
         {
-          "title": "Micron Down 44%. Its Last Five Busts Went Deeper",
-          "url": "https://www.trefis.com/stock/mu/articles/632011/micron-down-44-its-last-five-busts-went-deeper/2026-12-08?.tsrc=rss"
+          "title": "Prediction: Micron Stock Will Soar After Dec. 17.",
+          "url": "https://www.fool.com/investing/2026/12/09/prediction-micron-stock-will-soar-after-dec-17/?.tsrc=rss"
         }
       ]
     },
@@ -169,39 +143,26 @@ window.DAILY_DATA = {
       "ticker": "IBIT",
       "sector": "Crypto",
       "layer": "Speculation",
-      "price": 26.96,
-      "chg_pct": -2.14,
-      "vol_ratio": 1.8,
-      "rsi": 19.6,
+      "price": 26.85,
+      "chg_pct": -0.41,
+      "vol_ratio": 1.2,
+      "rsi": 20.3,
       "w52_pos_pct": 3,
       "analyst_target": null,
       "analyst_upside_pct": null,
       "days_to_earnings": null,
       "verdict": null,
-      "news": [
-        {
-          "title": "Bitcoin ETF Outflows Top $700 Million As Crypto Prices Plunge",
-          "url": "https://www.cryptoprowl.com/releases/bitcoin-etf-outflows-top-700-million-as-crypto-prices-plunge-8219?.tsrc=rss"
-        },
-        {
-          "title": "‘At $50,000, Miners Would Go Bankrupt and Be Forced to Sell Their BTC Reserves,’ Michael Burry Warned in February. Bitcoin Is Now Below That Price. Here’s What the Fall Has Cost a 62-Year-Old With $80,000 in a Bitcoin ETF",
-          "url": "https://247wallst.com/investing/2026/12/08/at-50000-miners-would-go-bankrupt-and-be-forced-to-sell-their-btc-reserves-michael-burry-warned-in-february-bitcoin-is-now-below-that-price-heres-what-the-fall-has-cost-a-62-year-old-with/?.tsrc=rss"
-        },
-        {
-          "title": "BC-Most Active Stocks",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/bc-most-active-stocks-153030346.html?.tsrc=rss"
-        }
-      ]
+      "news": []
     },
     {
       "ticker": "GLDM",
       "sector": "Commodities / Gold",
       "layer": "Stability",
-      "price": 74.79,
-      "chg_pct": -0.11,
-      "vol_ratio": 0.7,
-      "rsi": 45.8,
-      "w52_pos_pct": 17,
+      "price": 74.41,
+      "chg_pct": -0.51,
+      "vol_ratio": 0.6,
+      "rsi": 45.0,
+      "w52_pos_pct": 16,
       "analyst_target": null,
       "analyst_upside_pct": null,
       "days_to_earnings": null,
@@ -212,13 +173,13 @@ window.DAILY_DATA = {
       "ticker": "VST",
       "sector": "Energy / Nuclear",
       "layer": "Growth",
-      "price": 129.21,
-      "chg_pct": 0.12,
+      "price": 131.05,
+      "chg_pct": 1.42,
       "vol_ratio": 1.0,
-      "rsi": 49.0,
-      "w52_pos_pct": 26,
-      "analyst_target": 197.14,
-      "analyst_upside_pct": 52.6,
+      "rsi": 54.4,
+      "w52_pos_pct": 28,
+      "analyst_target": 197.23,
+      "analyst_upside_pct": 50.5,
       "days_to_earnings": null,
       "verdict": null,
       "news": []
@@ -227,27 +188,27 @@ window.DAILY_DATA = {
       "ticker": "APLD",
       "sector": "AI Infrastructure",
       "layer": "Speculation",
-      "price": 13.18,
-      "chg_pct": -9.04,
-      "vol_ratio": 1.1,
-      "rsi": 45.1,
-      "w52_pos_pct": 6,
+      "price": 12.92,
+      "chg_pct": -1.97,
+      "vol_ratio": 1.0,
+      "rsi": 45.5,
+      "w52_pos_pct": 5,
       "analyst_target": 54.31,
       "analyst_upside_pct": null,
       "days_to_earnings": null,
       "verdict": null,
       "news": [
         {
-          "title": "Bad News for Nvidia: Neoclouds Are Now Expected to Spend $515 Billion Less Through 2030",
-          "url": "https://www.tikr.com/blog/bad-news-for-nvidia-neoclouds-are-now-expected-to-spend-515-billion-less-through-2030?ref=yahoofinance&tlnk=yf-261207-292hh4vx&.tsrc=rss"
+          "title": "What Sent Applied Digital Stock Lower Since May?",
+          "url": "https://www.trefis.com/stock/apld/articles/632376/what-sent-applied-digital-stock-lower-since-may/2026-12-09?.tsrc=rss"
         },
         {
-          "title": "Bloomberg Intelligence Cut Its Neocloud Forecast 40%. Applied Digital Has $11 Billion Riding on CoreWeave",
-          "url": "https://www.tikr.com/blog/bloomberg-intelligence-cut-its-neocloud-forecast-40-applied-digital-has-11-billion-riding-on-coreweave?ref=yahoofinance&tlnk=yf-261207-593ppvjr&.tsrc=rss"
+          "title": "APLD Stock Drops Overnight: Applied Digital Prices $1.49B In Debt To Build Louisiana AI Data Center",
+          "url": "https://stocktwits.com/news-articles/markets/equity/apld-stock-drops-overnight-applied-digital-prices-debt-to-build-louisiana-ai-data-center/cN5jYbOR9vx?.tsrc=rss"
         },
         {
-          "title": "AI Data Center Builders Tap Junk Bond Market For Nearly $7B",
-          "url": "https://stocktwits.com/news-articles/markets/equity/ai-data-center-builders-tap-junk-bond-market-for-nearly-7-b/cN5WMIQR9MC?.tsrc=rss"
+          "title": "Applied Digital Announces Pricing of $1.49 Billion of Senior Secured Notes to Fund a data center at Delta Forge 1",
+          "url": "https://finance.yahoo.com/technology/ai/articles/applied-digital-announces-pricing-1-214000127.html?.tsrc=rss"
         }
       ]
     },
@@ -255,27 +216,27 @@ window.DAILY_DATA = {
       "ticker": "OKLO",
       "sector": "Nuclear Energy",
       "layer": "Speculation",
-      "price": 18.52,
-      "chg_pct": -6.28,
-      "vol_ratio": 1.1,
-      "rsi": 34.1,
-      "w52_pos_pct": 1,
+      "price": 19.08,
+      "chg_pct": 3.02,
+      "vol_ratio": 1.0,
+      "rsi": 38.3,
+      "w52_pos_pct": 2,
       "analyst_target": 55.43,
-      "analyst_upside_pct": 199.3,
+      "analyst_upside_pct": 190.5,
       "days_to_earnings": null,
       "verdict": null,
       "news": [
         {
+          "title": "Oklo's Zeno Power Deals Open New Growth Avenue in Space Energy",
+          "url": "https://finance.yahoo.com/energy/articles/oklos-zeno-power-deals-open-160900660.html?.tsrc=rss"
+        },
+        {
+          "title": "Oklo Sinks 14% in a Week, NuScale Down 13%, as the AI Selloff Buries Oklo’s First Isotope Deal",
+          "url": "https://www.tikr.com/blog/oklo-sinks-14-in-a-week-nuscale-down-13-as-the-ai-selloff-buries-oklos-first-isotope-deal?ref=yahoofinance&tlnk=yf-261208-4wvf7jrp&.tsrc=rss"
+        },
+        {
           "title": "Nasdaq Futures Struggle To Rebound After Tech Rout On AI Jitters, Fed Rate Hike Concerns: TSLA, OKLO, COGT, SOXX In Focus",
           "url": "https://stocktwits.com/news-articles/markets/equity/nasdaq-futures-struggle-to-rebound-after-tech-rout-on-ai-jitters-fed-rate-hike-concerns-tsla-oklo-cogt-soxx-in-focus/cN50ak1R9uW?.tsrc=rss"
-        },
-        {
-          "title": "Oklo Signs Multi-Year Americium-241 Supply Agreements With Zeno Power for Lunar Applications",
-          "url": "https://investorshub.advfn.com/market-news/article/41363/oklo-signs-multi-year-americium-241-supply-agreements-with-zeno-power-for-lunar-applications?.tsrc=rss"
-        },
-        {
-          "title": "Oklo Signs Multi-Million-Dollar Deals With Zeno Power – A Look At The Key Highlights",
-          "url": "https://stocktwits.com/news-articles/markets/equity/oklo-signs-multi-million-dollar-deals-with-zeno-power-a-look-at-the-key-highlights/cN5WkKjR9ML?.tsrc=rss"
         }
       ]
     },
@@ -283,100 +244,81 @@ window.DAILY_DATA = {
       "ticker": "DRAM",
       "sector": "Memory Chips",
       "layer": "Growth",
-      "price": 39.56,
-      "chg_pct": -6.32,
-      "vol_ratio": 0.7,
-      "rsi": 50.4,
-      "w52_pos_pct": 24,
+      "price": 39.82,
+      "chg_pct": 0.66,
+      "vol_ratio": 0.4,
+      "rsi": 51.3,
+      "w52_pos_pct": 25,
       "analyst_target": null,
       "analyst_upside_pct": null,
       "days_to_earnings": null,
       "verdict": null,
-      "news": [
-        {
-          "title": "Beyond the GPU: Themes ETFs Launches DDRX and OPTC, Targeting the Critical Infrastructure Powering AI",
-          "url": "https://finance.yahoo.com/technology/ai/articles/beyond-gpu-themes-etfs-launches-140000629.html?.tsrc=rss"
-        },
-        {
-          "title": "Memory Selloff Gives Investors a Shot at Market’s High Flyers",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/memory-selloff-gives-investors-shot-100402451.html?.tsrc=rss"
-        },
-        {
-          "title": "Weekly Options Come to the 2X Long DRAM ETF (RAM)",
-          "url": "https://finance.yahoo.com/markets/options/articles/weekly-options-come-2x-long-140700952.html?.tsrc=rss"
-        }
-      ]
+      "news": []
     },
     {
       "ticker": "CCJ",
       "sector": "אנרגיה",
       "layer": "Growth",
-      "price": 65.03,
-      "chg_pct": -1.54,
-      "vol_ratio": 0.6,
-      "rsi": 48.0,
+      "price": 65.38,
+      "chg_pct": 0.54,
+      "vol_ratio": 0.5,
+      "rsi": 51.9,
       "w52_pos_pct": 11,
-      "analyst_target": 113.87,
-      "analyst_upside_pct": 75.1,
+      "analyst_target": 114.14,
+      "analyst_upside_pct": 74.6,
       "days_to_earnings": null,
       "verdict": null,
-      "news": [
-        {
-          "title": "Cameco: 3 Key Takeaways for Long-Term Investors",
-          "url": "https://www.fool.com/earnings/takeaways/2026/12/07/cameco-3-key-takeaways-for-long-term-investors/?.tsrc=rss"
-        },
-        {
-          "title": "Cameco And 2 Other Top Canadian Growth Stocks",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/cameco-2-other-top-canadian-140704759.html?.tsrc=rss"
-        },
-        {
-          "title": "George Soros, Cathie Wood and Another Famous Investor Own Cameco. Here’s Who Bought Recently",
-          "url": "https://www.tikr.com/blog/george-soros-cathie-wood-and-another-famous-investor-own-cameco-heres-who-bought-recently?ref=yahoofinance&tlnk=yf-261206-frxg5vwr&.tsrc=rss"
-        }
-      ]
+      "news": []
     }
   ],
-  "watchlist_triggers": [],
+  "watchlist_triggers": [
+    {
+      "ticker": "ROCK",
+      "trigger_price": 28.0,
+      "current_price": 27.8,
+      "distance_pct": -0.71
+    }
+  ],
   "groq_insights": [],
   "sector_summary": [
     {
       "sector": "AI / Semiconductors",
-      "avg_chg_pct": -5.72,
+      "avg_chg_pct": -0.77,
       "tickers": [
         "NVDA"
       ]
     },
     {
       "sector": "Tech / Cloud / AI",
-      "avg_chg_pct": 1.9,
+      "avg_chg_pct": 3.99,
       "tickers": [
         "MSFT"
       ]
     },
     {
       "sector": "Tech / Search / AI",
-      "avg_chg_pct": 0.79,
+      "avg_chg_pct": -1.38,
       "tickers": [
         "GOOG"
       ]
     },
     {
       "sector": "Social Media / AI",
-      "avg_chg_pct": 3.98,
+      "avg_chg_pct": 1.54,
       "tickers": [
         "META"
       ]
     },
     {
       "sector": "Semiconductors",
-      "avg_chg_pct": -2.19,
+      "avg_chg_pct": 0.59,
       "tickers": [
         "AVGO"
       ]
     },
     {
       "sector": "Memory Chips",
-      "avg_chg_pct": -6.53,
+      "avg_chg_pct": -0.62,
       "tickers": [
         "MU",
         "DRAM"
@@ -384,42 +326,42 @@ window.DAILY_DATA = {
     },
     {
       "sector": "Crypto",
-      "avg_chg_pct": -2.14,
+      "avg_chg_pct": -0.41,
       "tickers": [
         "IBIT"
       ]
     },
     {
       "sector": "Commodities / Gold",
-      "avg_chg_pct": -0.11,
+      "avg_chg_pct": -0.51,
       "tickers": [
         "GLDM"
       ]
     },
     {
       "sector": "Energy / Nuclear",
-      "avg_chg_pct": 0.12,
+      "avg_chg_pct": 1.42,
       "tickers": [
         "VST"
       ]
     },
     {
       "sector": "AI Infrastructure",
-      "avg_chg_pct": -9.04,
+      "avg_chg_pct": -1.97,
       "tickers": [
         "APLD"
       ]
     },
     {
       "sector": "Nuclear Energy",
-      "avg_chg_pct": -6.28,
+      "avg_chg_pct": 3.02,
       "tickers": [
         "OKLO"
       ]
     },
     {
       "sector": "אנרגיה",
-      "avg_chg_pct": -1.54,
+      "avg_chg_pct": 0.54,
       "tickers": [
         "CCJ"
       ]
