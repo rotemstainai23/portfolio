@@ -1,12 +1,12 @@
 window.DAILY_DATA = {
-  "generated": "2026-12-14",
-  "generated_time": "16:38",
-  "market_date": "2026-12-14",
+  "generated": "2026-12-15",
+  "generated_time": "21:00",
+  "market_date": "2026-12-15",
   "has_alerts": false,
   "alert_tickers": [],
   "macro": {
-    "spy_chg_pct": 0.17,
-    "qqq_chg_pct": 0.39,
+    "spy_chg_pct": -1.25,
+    "qqq_chg_pct": -0.83,
     "vix": null
   },
   "holdings": [
@@ -14,28 +14,41 @@ window.DAILY_DATA = {
       "ticker": "NVDA",
       "sector": "AI / Semiconductors",
       "layer": "Growth",
-      "price": 126.94,
-      "chg_pct": -0.46,
-      "vol_ratio": 0.3,
-      "rsi": 19.6,
-      "w52_pos_pct": 3,
-      "analyst_target": 232.59,
-      "analyst_upside_pct": 83.2,
+      "price": 119.24,
+      "chg_pct": -3.54,
+      "vol_ratio": 0.8,
+      "rsi": 20.2,
+      "w52_pos_pct": 0,
+      "analyst_target": 232.07,
+      "analyst_upside_pct": 94.6,
       "days_to_earnings": null,
       "verdict": null,
-      "news": []
+      "news": [
+        {
+          "title": "Five Resilient Dow Jones Stocks Flash A Warning As Nvidia Hits New Low",
+          "url": "https://finance.yahoo.com/m/99ec9b08-e9e8-3c8b-a37d-90f2082aebf8/five-resilient-dow-jones.html?.tsrc=rss"
+        },
+        {
+          "title": "TerraFlow pitches new blueprint for power-hungry AI data centers",
+          "url": "https://finance.yahoo.com/technology/ai/articles/terraflow-pitches-blueprint-power-hungry-203000035.html?.tsrc=rss"
+        },
+        {
+          "title": "Nvidia Halts Shipments to China of AI Chips It Is Legally Allowed to Sell",
+          "url": "https://decrypt.co/385210/nvidia-halts-shipments-china-ai-chips?.tsrc=rss"
+        }
+      ]
     },
     {
       "ticker": "MSFT",
       "sector": "Tech / Cloud / AI",
       "layer": "Stability",
-      "price": 436.04,
-      "chg_pct": -0.88,
-      "vol_ratio": 0.3,
-      "rsi": 27.5,
-      "w52_pos_pct": 41,
+      "price": 422.45,
+      "chg_pct": -1.34,
+      "vol_ratio": 0.7,
+      "rsi": 22.8,
+      "w52_pos_pct": 35,
       "analyst_target": 636.55,
-      "analyst_upside_pct": 46.0,
+      "analyst_upside_pct": 50.7,
       "days_to_earnings": null,
       "verdict": null,
       "news": []
@@ -44,110 +57,112 @@ window.DAILY_DATA = {
       "ticker": "GOOG",
       "sector": "Tech / Search / AI",
       "layer": "Stability",
-      "price": 267.79,
-      "chg_pct": 1.13,
-      "vol_ratio": 0.3,
-      "rsi": 42.0,
-      "w52_pos_pct": 6,
+      "price": 258.96,
+      "chg_pct": -1.55,
+      "vol_ratio": 0.6,
+      "rsi": 38.0,
+      "w52_pos_pct": 0,
       "analyst_target": 389.2,
-      "analyst_upside_pct": 45.3,
+      "analyst_upside_pct": 50.3,
       "days_to_earnings": null,
       "verdict": null,
-      "news": []
+      "news": [
+        {
+          "title": "Rigetti Computing Is Down 53% This Year Despite Today’s 5% Gain. What Will It Take to Get RGTI Stock Back to $22?",
+          "url": "https://247wallst.com/investing/2026/12/15/rigetti-computing-is-down-53-this-year-despite-todays-5-gain-what-will-it-take-to-get-rgti-stock-back-to-22/?.tsrc=rss"
+        },
+        {
+          "title": "Meta’s Faustian Bargain Is Getting Expensive",
+          "url": "https://finance.yahoo.com/m/b29d4785-9368-370a-af25-52964390f31f/meta%E2%80%99s-faustian-bargain-is.html?.tsrc=rss"
+        },
+        {
+          "title": "Alphabet Has 53 Buy Ratings and No Sells. So Why Is the Stock Down 15% This Year?",
+          "url": "https://247wallst.com/investing/2026/12/15/alphabet-has-53-buy-ratings-and-no-sells-so-why-is-the-stock-down-15-this-year/?.tsrc=rss"
+        }
+      ]
     },
     {
       "ticker": "META",
       "sector": "Social Media / AI",
       "layer": "Growth",
-      "price": 673.01,
-      "chg_pct": -2.08,
-      "vol_ratio": 0.5,
-      "rsi": 70.2,
-      "w52_pos_pct": 59,
+      "price": 657.92,
+      "chg_pct": -0.19,
+      "vol_ratio": 0.6,
+      "rsi": 67.5,
+      "w52_pos_pct": 53,
       "analyst_target": 842.92,
-      "analyst_upside_pct": 25.2,
+      "analyst_upside_pct": 28.1,
       "days_to_earnings": null,
       "verdict": null,
-      "news": [
-        {
-          "title": "Outages hit Meta and Microsoft Azure. Neither was a cyberattack.",
-          "url": "https://finance.yahoo.com/video/outages-hit-meta-and-microsoft-azure-neither-was-a-cyberattack-143025704.html?.tsrc=rss"
-        },
-        {
-          "title": "Meta’s Muse Keeps 4 in 10 New Users After a Week, About 3x Rival Apps, per Citi. Meta’s AI Push Is Sticking",
-          "url": "https://www.tikr.com/blog/metas-muse-keeps-4-in-10-new-users-after-a-week-about-3x-rival-apps-per-citi-metas-ai-push-is-sticking?ref=yahoofinance&tlnk=yf-261214-mq2vm2m5&.tsrc=rss"
-        },
-        {
-          "title": "Cathie Wood Dumps $10.9 Million in Meta Stock",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/cathie-wood-dumps-10-9-155440950.html?.tsrc=rss"
-        }
-      ]
+      "news": []
     },
     {
       "ticker": "AVGO",
       "sector": "Semiconductors",
       "layer": "Growth",
-      "price": 356.98,
-      "chg_pct": 1.76,
-      "vol_ratio": 0.4,
-      "rsi": 65.6,
-      "w52_pos_pct": 36,
-      "analyst_target": 503.98,
-      "analyst_upside_pct": 41.2,
+      "price": 349.96,
+      "chg_pct": 0.53,
+      "vol_ratio": 0.7,
+      "rsi": 69.5,
+      "w52_pos_pct": 33,
+      "analyst_target": 502.07,
+      "analyst_upside_pct": 43.5,
       "days_to_earnings": null,
       "verdict": null,
-      "news": [
-        {
-          "title": "IREN Sinks 12% on Broadcom’s Neocloud Warning. A $6 Billion Funding Gap Makes It Worse",
-          "url": "https://www.tikr.com/blog/iren-sinks-12-on-broadcoms-neocloud-warning-a-6-billion-funding-gap-makes-it-worse?ref=yahoofinance&tlnk=yf-261214-mc7cx2qr&.tsrc=rss"
-        },
-        {
-          "title": "These 3 Stocks Could Outperform Even Wall Street’s Expectations",
-          "url": "https://247wallst.com/investing/2026/12/14/these-3-stocks-could-outperform-even-wall-streets-expectations/?.tsrc=rss"
-        },
-        {
-          "title": "Own Astera Labs? Broadcom's Quarter Doesn't Settle Your Risk",
-          "url": "https://www.trefis.com/stock/alab/articles/634583/own-astera-labs-broadcom-s-quarter-doesn-t-settle-your-risk/2026-12-14?.tsrc=rss"
-        }
-      ]
+      "news": []
     },
     {
       "ticker": "MU",
       "sector": "Memory Chips",
       "layer": "Growth",
-      "price": 781.84,
-      "chg_pct": 3.32,
-      "vol_ratio": 0.5,
-      "rsi": 56.6,
-      "w52_pos_pct": 54,
-      "analyst_target": 1417.91,
-      "analyst_upside_pct": 81.4,
-      "days_to_earnings": 3,
+      "price": 742.88,
+      "chg_pct": 0.44,
+      "vol_ratio": 0.9,
+      "rsi": 61.8,
+      "w52_pos_pct": 50,
+      "analyst_target": 1394.58,
+      "analyst_upside_pct": 87.7,
+      "days_to_earnings": 2,
       "verdict": null,
-      "news": [
-        {
-          "title": "These 3 Stocks Could Outperform Even Wall Street’s Expectations",
-          "url": "https://247wallst.com/investing/2026/12/14/these-3-stocks-could-outperform-even-wall-streets-expectations/?.tsrc=rss"
-        },
-        {
-          "title": "“A Processor in an AI System Is Many Times Sitting Idle,” Says Micron’s CEO. Memory Is the Fix He’s Selling",
-          "url": "https://www.tikr.com/blog/a-processor-in-an-ai-system-is-many-times-sitting-idle-says-microns-ceo-memory-is-the-fix-hes-selling?ref=yahoofinance&tlnk=yf-261214-m4jvvrqr&.tsrc=rss"
-        },
-        {
-          "title": "HBM Is “One of the Most Complex Semiconductor Products That’s Ever Been Built,” Says Micron’s DeBoer. Rivals Can’t Rush That",
-          "url": "https://www.tikr.com/blog/hbm-is-one-of-the-most-complex-semiconductor-products-thats-ever-been-built-says-microns-deboer-rivals-cant-rush-that?ref=yahoofinance&tlnk=yf-261214-gr64jgxc&.tsrc=rss"
-        }
-      ]
+      "news": []
     },
     {
       "ticker": "IBIT",
       "sector": "Crypto",
       "layer": "Speculation",
-      "price": 26.51,
-      "chg_pct": 0.88,
-      "vol_ratio": 0.3,
-      "rsi": 22.5,
-      "w52_pos_pct": 2,
+      "price": 25.66,
+      "chg_pct": -2.43,
+      "vol_ratio": 0.7,
+      "rsi": 21.8,
+      "w52_pos_pct": 1,
+      "analyst_target": null,
+      "analyst_upside_pct": null,
+      "days_to_earnings": null,
+      "verdict": null,
+      "news": [
+        {
+          "title": "BlackRock's Bitcoin ETF Signals More Pain for US Investors Already Down 40%",
+          "url": "https://beincrypto.com/blackrock-bitcoin-etf-ibit-death-cross/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss"
+        },
+        {
+          "title": "Is IBIT ‘a Lazy Way’ to Own Bitcoin? Arca’s David Nage on Its Identity Issue",
+          "url": "https://unchainedcrypto.com/is-ibit-a-lazy-way-to-own-bitcoin-arcas-david-nage-on-its-identity-issue/?.tsrc=rss"
+        },
+        {
+          "title": "Crypto ETFs Rebound as Quantum Fears Ease: Can the Rally Last in 2027?",
+          "url": "https://finance.yahoo.com/markets/crypto/articles/crypto-etfs-rebound-quantum-fears-130000004.html?.tsrc=rss"
+        }
+      ]
+    },
+    {
+      "ticker": "GLDM",
+      "sector": "Commodities / Gold",
+      "layer": "Stability",
+      "price": 73.21,
+      "chg_pct": 1.08,
+      "vol_ratio": 0.6,
+      "rsi": 60.5,
+      "w52_pos_pct": 13,
       "analyst_target": null,
       "analyst_upside_pct": null,
       "days_to_earnings": null,
@@ -155,70 +170,29 @@ window.DAILY_DATA = {
       "news": []
     },
     {
-      "ticker": "GLDM",
-      "sector": "Commodities / Gold",
-      "layer": "Stability",
-      "price": 72.45,
-      "chg_pct": -1.54,
-      "vol_ratio": 0.3,
-      "rsi": 52.0,
-      "w52_pos_pct": 11,
-      "analyst_target": null,
-      "analyst_upside_pct": null,
-      "days_to_earnings": null,
-      "verdict": null,
-      "news": [
-        {
-          "title": "Diversify Beyond the AI-Heavy Market in 2027 With Gold and Silver ETFs",
-          "url": "https://finance.yahoo.com/markets/commodities/articles/diversify-beyond-ai-heavy-market-144200792.html?.tsrc=rss"
-        },
-        {
-          "title": "ETFs to Benefit as US War Funding Faces Scrutiny",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/etfs-benefit-us-war-funding-155300668.html?.tsrc=rss"
-        },
-        {
-          "title": "Here's Why Long-Term Investors Shouldn't Overlook Gold ETFs",
-          "url": "https://finance.yahoo.com/markets/commodities/articles/heres-why-long-term-investors-141200018.html?.tsrc=rss"
-        }
-      ]
-    },
-    {
       "ticker": "VST",
       "sector": "Energy / Nuclear",
       "layer": "Growth",
-      "price": 128.46,
-      "chg_pct": 2.4,
-      "vol_ratio": 0.3,
-      "rsi": 55.2,
-      "w52_pos_pct": 25,
+      "price": 129.38,
+      "chg_pct": 1.4,
+      "vol_ratio": 0.6,
+      "rsi": 60.3,
+      "w52_pos_pct": 26,
       "analyst_target": 197.49,
-      "analyst_upside_pct": 53.7,
+      "analyst_upside_pct": 52.6,
       "days_to_earnings": null,
       "verdict": null,
-      "news": [
-        {
-          "title": "One Reason Vistra Stock Looks Better Than Its Price",
-          "url": "https://www.trefis.com/stock/vst/articles/634606/one-reason-vistra-stock-looks-better-than-its-price/2026-12-14?.tsrc=rss"
-        },
-        {
-          "title": "Texas Delayed 18 Large Projects That “Couldn’t Prove Financing or Land Ownership,” Unusual Whales Says. That’s a Warning for Vistra",
-          "url": "https://www.tikr.com/blog/texas-delayed-18-large-projects-that-couldnt-prove-financing-or-land-ownership-unusual-whales-says-thats-a-warning-for-vistra?ref=yahoofinance&tlnk=yf-261213-3w2rwp3p&.tsrc=rss"
-        },
-        {
-          "title": "Vistra (VST) Stock Still Looks Below Fair Value Following Its Big Five Year Run",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/vistra-vst-stock-still-looks-201702857.html?.tsrc=rss"
-        }
-      ]
+      "news": []
     },
     {
       "ticker": "APLD",
       "sector": "AI Infrastructure",
       "layer": "Speculation",
-      "price": 10.52,
-      "chg_pct": -1.31,
-      "vol_ratio": 0.4,
-      "rsi": 35.6,
-      "w52_pos_pct": 0,
+      "price": 10.37,
+      "chg_pct": 0.29,
+      "vol_ratio": 0.6,
+      "rsi": 40.8,
+      "w52_pos_pct": 1,
       "analyst_target": 52.71,
       "analyst_upside_pct": null,
       "days_to_earnings": null,
@@ -229,109 +203,102 @@ window.DAILY_DATA = {
       "ticker": "OKLO",
       "sector": "Nuclear Energy",
       "layer": "Speculation",
-      "price": 18.54,
-      "chg_pct": 2.27,
-      "vol_ratio": 0.3,
-      "rsi": 41.6,
+      "price": 18.24,
+      "chg_pct": -0.95,
+      "vol_ratio": 1.1,
+      "rsi": 45.9,
       "w52_pos_pct": 1,
-      "analyst_target": 48.36,
-      "analyst_upside_pct": 160.8,
+      "analyst_target": 46.78,
+      "analyst_upside_pct": 156.5,
       "days_to_earnings": null,
       "verdict": null,
-      "news": [
-        {
-          "title": "OKLO Stock Slides 20% in Six Sessions: Is It Worth Buying Now?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/oklo-stock-slides-20-six-133900362.html?.tsrc=rss"
-        },
-        {
-          "title": "Nuclear Waste Innovator Deep Isolation Featured with Oklo on Bloomberg TV",
-          "url": "https://finance.yahoo.com/energy/articles/nuclear-waste-innovator-deep-isolation-130000007.html?.tsrc=rss"
-        },
-        {
-          "title": "Oklo Is Down 75% in 2026. Its First Isotope Deal Can’t Hide a Slipping Aurora Timeline",
-          "url": "https://www.tikr.com/blog/oklo-is-down-75-in-2026-its-first-isotope-deal-cant-hide-a-slipping-aurora-timeline?ref=yahoofinance&tlnk=yf-261212-f7c7pgw8&.tsrc=rss"
-        }
-      ]
+      "news": []
     },
     {
       "ticker": "DRAM",
       "sector": "Memory Chips",
       "layer": "Growth",
-      "price": 40.86,
-      "chg_pct": 1.26,
-      "vol_ratio": 0.3,
-      "rsi": 52.3,
-      "w52_pos_pct": 27,
+      "price": 38.51,
+      "chg_pct": -2.25,
+      "vol_ratio": 0.6,
+      "rsi": 55.1,
+      "w52_pos_pct": 22,
       "analyst_target": null,
       "analyst_upside_pct": null,
       "days_to_earnings": null,
       "verdict": null,
-      "news": []
+      "news": [
+        {
+          "title": "The Roundhill Memory ETF Just Had Its Longest Losing Streak This Year. Here's the 1 Move I'm Making Right Now.",
+          "url": "https://www.fool.com/investing/2026/12/10/the-roundhill-memory-etf-just-had-its-longest-losing-streak-this-year-here-s-the-1-move-i-m-making-right-now/?.tsrc=rss"
+        },
+        {
+          "title": "Beyond the GPU: Themes ETFs Launches DDRX and OPTC, Targeting the Critical Infrastructure Powering AI",
+          "url": "https://finance.yahoo.com/technology/ai/articles/beyond-gpu-themes-etfs-launches-140000629.html?.tsrc=rss"
+        },
+        {
+          "title": "Memory Selloff Gives Investors a Shot at Market’s High Flyers",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/memory-selloff-gives-investors-shot-100402451.html?.tsrc=rss"
+        }
+      ]
     },
     {
       "ticker": "CCJ",
       "sector": "אנרגיה",
       "layer": "Growth",
-      "price": 64.36,
-      "chg_pct": 1.31,
-      "vol_ratio": 0.2,
-      "rsi": 57.5,
-      "w52_pos_pct": 10,
-      "analyst_target": 112.52,
-      "analyst_upside_pct": 74.8,
+      "price": 63.81,
+      "chg_pct": 0.38,
+      "vol_ratio": 0.6,
+      "rsi": 62.0,
+      "w52_pos_pct": 9,
+      "analyst_target": 112.67,
+      "analyst_upside_pct": 76.6,
       "days_to_earnings": null,
       "verdict": null,
       "news": []
     }
   ],
-  "watchlist_triggers": [
-    {
-      "ticker": "ROCK",
-      "trigger_price": 28.0,
-      "current_price": 27.18,
-      "distance_pct": -2.93
-    }
-  ],
+  "watchlist_triggers": [],
   "groq_insights": [],
   "sector_summary": [
     {
       "sector": "AI / Semiconductors",
-      "avg_chg_pct": -0.46,
+      "avg_chg_pct": -3.54,
       "tickers": [
         "NVDA"
       ]
     },
     {
       "sector": "Tech / Cloud / AI",
-      "avg_chg_pct": -0.88,
+      "avg_chg_pct": -1.34,
       "tickers": [
         "MSFT"
       ]
     },
     {
       "sector": "Tech / Search / AI",
-      "avg_chg_pct": 1.13,
+      "avg_chg_pct": -1.55,
       "tickers": [
         "GOOG"
       ]
     },
     {
       "sector": "Social Media / AI",
-      "avg_chg_pct": -2.08,
+      "avg_chg_pct": -0.19,
       "tickers": [
         "META"
       ]
     },
     {
       "sector": "Semiconductors",
-      "avg_chg_pct": 1.76,
+      "avg_chg_pct": 0.53,
       "tickers": [
         "AVGO"
       ]
     },
     {
       "sector": "Memory Chips",
-      "avg_chg_pct": 2.29,
+      "avg_chg_pct": -0.91,
       "tickers": [
         "MU",
         "DRAM"
@@ -339,42 +306,42 @@ window.DAILY_DATA = {
     },
     {
       "sector": "Crypto",
-      "avg_chg_pct": 0.88,
+      "avg_chg_pct": -2.43,
       "tickers": [
         "IBIT"
       ]
     },
     {
       "sector": "Commodities / Gold",
-      "avg_chg_pct": -1.54,
+      "avg_chg_pct": 1.08,
       "tickers": [
         "GLDM"
       ]
     },
     {
       "sector": "Energy / Nuclear",
-      "avg_chg_pct": 2.4,
+      "avg_chg_pct": 1.4,
       "tickers": [
         "VST"
       ]
     },
     {
       "sector": "AI Infrastructure",
-      "avg_chg_pct": -1.31,
+      "avg_chg_pct": 0.29,
       "tickers": [
         "APLD"
       ]
     },
     {
       "sector": "Nuclear Energy",
-      "avg_chg_pct": 2.27,
+      "avg_chg_pct": -0.95,
       "tickers": [
         "OKLO"
       ]
     },
     {
       "sector": "אנרגיה",
-      "avg_chg_pct": 1.31,
+      "avg_chg_pct": 0.38,
       "tickers": [
         "CCJ"
       ]
