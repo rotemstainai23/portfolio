@@ -1,19 +1,19 @@
 {
-  "generated": "2026-12-13",
-  "week_label": "שבוע 07/12-13/12",
+  "generated": "2026-12-20",
+  "week_label": "שבוע 14/12-20/12",
   "ceo_verdict": "",
   "portfolio_performance": {
-    "total_value": 1663,
-    "week_pct": -3.7,
-    "total_pnl_pct": -19.1,
+    "total_value": 1753,
+    "week_pct": 8.3,
+    "total_pnl_pct": -14.7,
     "ytd_pct": null,
-    "vs_spy_week": 0.9,
-    "regime": "mixed"
+    "vs_spy_week": 4.9,
+    "regime": "risk_on"
   },
   "macro_snapshot": {
-    "vix": 23.25,
-    "spy_week_pct": -4.6,
-    "qqq_week_pct": -4.7,
+    "vix": 17.39,
+    "spy_week_pct": 3.4,
+    "qqq_week_pct": 7.2,
     "dxy_trend": null,
     "rate_outlook": null,
     "regime_note": null
@@ -22,7 +22,7 @@
     {
       "ticker": "NVDA",
       "company": "NVDA",
-      "price_change_pct": -15.3,
+      "price_change_pct": 12.5,
       "status": "",
       "key_news": "",
       "headline": "",
@@ -31,7 +31,7 @@
     {
       "ticker": "MSFT",
       "company": "MSFT",
-      "price_change_pct": -5.8,
+      "price_change_pct": 2.4,
       "status": "",
       "key_news": "",
       "headline": "",
@@ -40,7 +40,7 @@
     {
       "ticker": "GOOG",
       "company": "GOOG",
-      "price_change_pct": -8.0,
+      "price_change_pct": 3.8,
       "status": "",
       "key_news": "",
       "headline": "",
@@ -49,7 +49,7 @@
     {
       "ticker": "META",
       "company": "META",
-      "price_change_pct": 9.5,
+      "price_change_pct": 9.7,
       "status": "",
       "key_news": "",
       "headline": "",
@@ -58,7 +58,7 @@
     {
       "ticker": "AVGO",
       "company": "AVGO",
-      "price_change_pct": 2.0,
+      "price_change_pct": 21.2,
       "status": "",
       "key_news": "",
       "headline": "",
@@ -67,7 +67,7 @@
     {
       "ticker": "MU",
       "company": "MU",
-      "price_change_pct": -0.6,
+      "price_change_pct": 13.6,
       "status": "WATCHLIST",
       "key_news": "**ועדת השקעות - ישיבה** **אימות קלטים** * HANDOFF אנליסט: קיבלנו",
       "headline": "",
@@ -76,7 +76,7 @@
     {
       "ticker": "IBIT",
       "company": "IBIT",
-      "price_change_pct": -11.4,
+      "price_change_pct": -3.5,
       "status": "",
       "key_news": "",
       "headline": "",
@@ -85,7 +85,7 @@
     {
       "ticker": "GLDM",
       "company": "GLDM",
-      "price_change_pct": -0.6,
+      "price_change_pct": -1.2,
       "status": "",
       "key_news": "",
       "headline": "",
@@ -94,7 +94,7 @@
     {
       "ticker": "VST",
       "company": "VST",
-      "price_change_pct": -6.2,
+      "price_change_pct": 6.3,
       "status": "",
       "key_news": "",
       "headline": "",
@@ -103,7 +103,7 @@
     {
       "ticker": "APLD",
       "company": "APLD",
-      "price_change_pct": -34.0,
+      "price_change_pct": 5.4,
       "status": "",
       "key_news": "",
       "headline": "",
@@ -112,7 +112,7 @@
     {
       "ticker": "OKLO",
       "company": "OKLO",
-      "price_change_pct": -20.2,
+      "price_change_pct": 19.0,
       "status": "",
       "key_news": "",
       "headline": "",
@@ -121,7 +121,7 @@
     {
       "ticker": "DRAM",
       "company": "DRAM",
-      "price_change_pct": -9.5,
+      "price_change_pct": 5.9,
       "status": null,
       "key_news": "[ic: לא התקבל פלט מ-Groq]",
       "headline": "",
@@ -130,7 +130,7 @@
     {
       "ticker": "CCJ",
       "company": "CCJ",
-      "price_change_pct": -6.7,
+      "price_change_pct": 8.3,
       "status": "WATCHLIST",
       "key_news": "| מדד | ערך | | --- | --- | | שם חברה | CAMECO CORPORATION |",
       "headline": "",
@@ -165,16 +165,16 @@
   "action_items": [],
   "macro": {
     "spy": {
-      "price": 705.29,
-      "chg_week": -4.6
+      "price": 727.39,
+      "chg_week": 3.4
     },
     "qqq": {
-      "price": 640.57,
-      "chg_week": -4.7
+      "price": 677.9,
+      "chg_week": 7.2
     },
     "vix": {
-      "price": 23.25,
-      "chg_week": 25.9
+      "price": 17.39,
+      "chg_week": -33.7
     }
   }
 }
