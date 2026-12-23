@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-22",
-  "generated_time": "08:15",
-  "market_date": "2026-12-22",
+  "generated": "2026-12-23",
+  "generated_time": "08:05",
+  "market_date": "2026-12-23",
   "has_alerts": false,
   "alert_tickers": [],
   "macro": {
@@ -16,7 +16,7 @@
       "layer": "Growth",
       "price": 141.44,
       "chg_pct": 0.16,
-      "vol_ratio": 0.7,
+      "vol_ratio": 0.6,
       "rsi": 39.0,
       "w52_pos_pct": 19,
       "analyst_target": 231.21,
@@ -31,7 +31,7 @@
       "layer": "Stability",
       "price": 458.76,
       "chg_pct": 1.46,
-      "vol_ratio": 1.0,
+      "vol_ratio": 0.6,
       "rsi": 44.3,
       "w52_pos_pct": 52,
       "analyst_target": 634.14,
@@ -46,7 +46,7 @@
       "layer": "Stability",
       "price": 285.87,
       "chg_pct": 2.61,
-      "vol_ratio": 0.9,
+      "vol_ratio": 0.5,
       "rsi": 42.2,
       "w52_pos_pct": 20,
       "analyst_target": 389.2,
@@ -55,16 +55,16 @@
       "verdict": null,
       "news": [
         {
-          "title": "Why I’m Bearish on Anthropic (ANT) Despite Claude’s Growth",
-          "url": "https://finance.yahoo.com/technology/ai/articles/why-m-bearish-anthropic-ant-212100671.html?.tsrc=rss"
+          "title": "5 Most Valuable Companies in the World Right Now",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/5-most-valuable-companies-world-231630398.html?.tsrc=rss"
         },
         {
-          "title": "Stocks Rise on Solid Fundamentals and Seasonal Hope: Stock Market Today",
-          "url": "https://www.kiplinger.com/investing/stocks/stocks-rise-on-solid-fundamentals-and-seasonal-hope-stock-market-today?.tsrc=rss"
+          "title": "JPMorgan Cuts S&P 500 Target, but Says These 2 Stocks Are Top Picks for 2027",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/jpmorgan-cuts-p-500-target-190446557.html?.tsrc=rss"
         },
         {
-          "title": "Broadcom (AVGO) Is Growing Faster than Ever, and I Think the Stock Has Room to Run",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/broadcom-avgo-growing-faster-ever-195700430.html?.tsrc=rss"
+          "title": "Should Google's $200 Billion AI Bill Make You Sell?",
+          "url": "https://www.trefis.com/stock/googl/articles/637548/should-google-s-200-billion-ai-bill-make-you-sell/2026-12-22?.tsrc=rss"
         }
       ]
     },
@@ -74,10 +74,10 @@
       "layer": "Growth",
       "price": 722.49,
       "chg_pct": 1.41,
-      "vol_ratio": 0.9,
+      "vol_ratio": 0.8,
       "rsi": 68.6,
       "w52_pos_pct": 78,
-      "analyst_target": 841.31,
+      "analyst_target": 840.88,
       "analyst_upside_pct": 16.4,
       "days_to_earnings": null,
       "verdict": null,
@@ -89,7 +89,7 @@
       "layer": "Growth",
       "price": 399.79,
       "chg_pct": 2.24,
-      "vol_ratio": 0.8,
+      "vol_ratio": 0.7,
       "rsi": 71.6,
       "w52_pos_pct": 56,
       "analyst_target": 502.07,
@@ -98,16 +98,16 @@
       "verdict": null,
       "news": [
         {
-          "title": "Oracle stock rises on AI trade optimism, US government data initiative",
-          "url": "https://finance.yahoo.com/markets/article/oracle-stock-extends-gains-as-ai-trade-rebounds-143718155.html?.tsrc=rss"
+          "title": "CoreWeave Is the Real Winner of Broadcom’s OpenAI Backstop, Not Oracle",
+          "url": "https://www.tikr.com/blog/coreweave-stock-broadcom-openai-backstop?ref=yahoofinance&tlnk=yf-261222-mpxq3677&.tsrc=rss"
         },
         {
-          "title": "Is Broadcom a Millionaire-Maker Stock?",
-          "url": "https://www.fool.com/investing/2026/12/22/is-broadcom-a-millionaire-maker-stock/?.tsrc=rss"
+          "title": "Apple vs. Broadcom: Which Stock Is a Better Buy for 2027?",
+          "url": "https://www.fool.com/coverage/better-buy/2026/12/22/apple-vs-broadcom-which-stock-is-a-better-buy-for-2027/?.tsrc=rss"
         },
         {
-          "title": "Broadcom To Lead The Next Big Wave Of AI Chips After Nvidia, Says Morningstar — Here Are 4 Other Stock Picks For 2027",
-          "url": "https://stocktwits.com/news-articles/markets/equity/2027-stocks-to-watch-avgo-lhx-clx-lpla-dvn-morningstar/cNdWCu6RaEo?.tsrc=rss"
+          "title": "Why does Broadcom (AVGO) Rank Among the Top 10 Most Valuable Companies in the World?",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/why-does-broadcom-avgo-rank-233329005.html?.tsrc=rss"
         }
       ]
     },
@@ -132,7 +132,7 @@
       "layer": "Speculation",
       "price": 25.27,
       "chg_pct": -2.13,
-      "vol_ratio": 0.7,
+      "vol_ratio": 0.9,
       "rsi": 19.4,
       "w52_pos_pct": 4,
       "analyst_target": null,
@@ -141,16 +141,16 @@
       "verdict": null,
       "news": [
         {
+          "title": "IBIT Is Half Off. Bitcoin Usually Fell Further First",
+          "url": "https://www.trefis.com/stock/ibit/articles/637346/bitcoin-at-half-off-lower-a-year-later-5-of-7-times-where-ibit-stands/2026-12-22?.tsrc=rss"
+        },
+        {
           "title": "Traders Are Shorting 51 Million Shares of BlackRock’s Bitcoin ETF. What’s Driving the Selling?",
           "url": "https://247wallst.com/investing/cryptocurrency/2026/12/19/traders-are-shorting-51-million-shares-of-blackrocks-bitcoin-etf-whats-driving-the-selling/?.tsrc=rss"
         },
         {
           "title": "$100,000 In IBIT Became About $98,000; Gold Beat It",
           "url": "https://www.trefis.com/stock/ibit/articles/635555/100-000-in-ibit-became-91-000-in-gold-176-000/2026-12-18?.tsrc=rss"
-        },
-        {
-          "title": "Why IBIT's 65% Fall May Not Be Over",
-          "url": "https://www.trefis.com/stock/ibit/articles/635609/every-big-bitcoin-fall-bottomed-by-day-406-ibit-hit-a-low-on-day-436/2026-12-17?.tsrc=rss"
         }
       ]
     },
@@ -160,7 +160,7 @@
       "layer": "Stability",
       "price": 71.53,
       "chg_pct": -0.82,
-      "vol_ratio": 1.2,
+      "vol_ratio": 0.8,
       "rsi": 50.5,
       "w52_pos_pct": 9,
       "analyst_target": null,
@@ -175,7 +175,7 @@
       "layer": "Growth",
       "price": 148.9,
       "chg_pct": 6.46,
-      "vol_ratio": 1.9,
+      "vol_ratio": 0.8,
       "rsi": 67.5,
       "w52_pos_pct": 53,
       "analyst_target": 198.92,
@@ -184,16 +184,16 @@
       "verdict": null,
       "news": [
         {
-          "title": "Amazon's nuclear deal lights up Vistra and X-Energy stocks",
-          "url": "https://finance.yahoo.com/markets/stocks/article/amazons-nuclear-deal-lights-up-vistra-and-x-energy-stocks-211624283.html?.tsrc=rss"
+          "title": "Amazon.com (AMZN), Why Is It Getting Fresh Attention Today?",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/amazon-com-amzn-why-getting-221017841.html?.tsrc=rss"
         },
         {
-          "title": "Sector Update: Energy Stocks Gain Monday",
-          "url": "https://finance.yahoo.com/energy/articles/sector-energy-stocks-gain-monday-210335088.html?.tsrc=rss"
+          "title": "Is Vistra (VST) Undervalued Following Its PHLX Utility Sector Index Inclusion?",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/vistra-vst-undervalued-following-phlx-211232085.html?.tsrc=rss"
         },
         {
-          "title": "Amazon Signs a 20-Year, 1,872 MW Nuclear Deal, Sending Vistra Stock Up 5%",
-          "url": "https://finance.yahoo.com/energy/articles/amazon-signs-20-1-872-192634558.html?.tsrc=rss"
+          "title": "BofA Raises Vistra Stock Target Twice in Two Days to $215",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/bofa-raises-vistra-stock-target-201956301.html?.tsrc=rss"
         }
       ]
     },
@@ -203,25 +203,25 @@
       "layer": "Speculation",
       "price": 11.38,
       "chg_pct": -7.25,
-      "vol_ratio": 1.0,
+      "vol_ratio": 0.8,
       "rsi": 30.0,
       "w52_pos_pct": 3,
       "analyst_target": 49.12,
       "analyst_upside_pct": null,
-      "days_to_earnings": null,
+      "days_to_earnings": 15,
       "verdict": null,
       "news": [
         {
+          "title": "Applied Digital Sets Fiscal Second Quarter 2027 Conference Call for Thursday, January 7, 2027, at 5:00 p.m. Eastern Time",
+          "url": "https://finance.yahoo.com/technology/ai/articles/applied-digital-sets-fiscal-second-130000007.html?.tsrc=rss"
+        },
+        {
+          "title": "Could Applied Digital Actually Climb 49%? Or Is UBS Totally Wrong?",
+          "url": "https://www.tikr.com/blog/could-applied-digital-actually-climb-49-or-is-ubs-totally-wrong?ref=yahoofinance&tlnk=yf-261222-55g2jh6v&.tsrc=rss"
+        },
+        {
           "title": "NVDA, MU, SNDK, APLD Slide Overnight — China Reportedly Weighs Pushback Against US Chip Bill Targeting GPU Rentals",
           "url": "https://stocktwits.com/news-articles/markets/equity/nvda-mu-sndk-apld-china-pushback-us-chip-bill-gpu-rentals/cNdhEGzRa4d?.tsrc=rss"
-        },
-        {
-          "title": "Applied Digital Fell 56% in 2026 but Just Borrowed Another $1.49 Billion at 8.5%",
-          "url": "https://www.tikr.com/blog/applied-digital-fell-56-in-2026-but-just-borrowed-another-1-49-billion-at-8-5?ref=yahoofinance&tlnk=yf-261221-3mgj6p9j&.tsrc=rss"
-        },
-        {
-          "title": "Applied Digital's Stronger Lease Terms Tempered by Financing Costs, Share Dilution, Morgan Stanley Says",
-          "url": "https://finance.yahoo.com/technology/articles/applied-digital-apos-stronger-lease-155106136.html?.tsrc=rss"
         }
       ]
     },
@@ -231,27 +231,14 @@
       "layer": "Speculation",
       "price": 21.88,
       "chg_pct": -0.05,
-      "vol_ratio": 1.9,
+      "vol_ratio": 1.0,
       "rsi": 44.9,
       "w52_pos_pct": 5,
       "analyst_target": 46.78,
       "analyst_upside_pct": 113.8,
       "days_to_earnings": null,
       "verdict": null,
-      "news": [
-        {
-          "title": "Amazon's nuclear deal lights up Vistra and X-Energy stocks",
-          "url": "https://finance.yahoo.com/markets/stocks/article/amazons-nuclear-deal-lights-up-vistra-and-x-energy-stocks-211624283.html?.tsrc=rss"
-        },
-        {
-          "title": "Oklo Rises 4%, NuScale Up 0.5% as Amazon Backs 12-Reactor X-energy Plant at Vistra’s Beaver Valley",
-          "url": "https://www.tikr.com/blog/oklo-rises-4-nuscale-up-0-5-as-amazon-backs-12-reactor-x-energy-plant-at-vistras-beaver-valley?ref=yahoofinance&tlnk=yf-261221-8h3cf4w3&.tsrc=rss"
-        },
-        {
-          "title": "Following Lightbridge And Meta News Is Oklo (OKLO) Still Below Fair Value?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/following-lightbridge-meta-news-oklo-150803461.html?.tsrc=rss"
-        }
-      ]
+      "news": []
     },
     {
       "ticker": "DRAM",
@@ -274,11 +261,11 @@
       "layer": "Growth",
       "price": 67.38,
       "chg_pct": -0.62,
-      "vol_ratio": 0.6,
+      "vol_ratio": 0.7,
       "rsi": 52.9,
       "w52_pos_pct": 14,
-      "analyst_target": 114.05,
-      "analyst_upside_pct": 69.3,
+      "analyst_target": 113.96,
+      "analyst_upside_pct": 69.1,
       "days_to_earnings": null,
       "verdict": null,
       "news": []
@@ -376,8 +363,8 @@
   "insider_alerts": {
     "VST": {
       "buy_val": 1173069.25,
-      "sell_val": 17731775.83,
-      "net": -16558706.58,
+      "sell_val": 16656776.83,
+      "net": -15483707.58,
       "verdict": "נטו מכירה בשוק הפתוח"
     },
     "APLD": {
