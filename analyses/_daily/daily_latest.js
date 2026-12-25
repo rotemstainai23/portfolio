@@ -1,12 +1,12 @@
 window.DAILY_DATA = {
-  "generated": "2026-12-24",
-  "generated_time": "08:04",
-  "market_date": "2026-12-24",
+  "generated": "2026-12-25",
+  "generated_time": "08:23",
+  "market_date": "2026-12-25",
   "has_alerts": false,
   "alert_tickers": [],
   "macro": {
     "spy_chg_pct": 0.79,
-    "qqq_chg_pct": 1.21,
+    "qqq_chg_pct": 0.53,
     "vix": null
   },
   "holdings": [
@@ -14,41 +14,28 @@ window.DAILY_DATA = {
       "ticker": "NVDA",
       "sector": "AI / Semiconductors",
       "layer": "Growth",
-      "price": 140.81,
-      "chg_pct": 4.36,
-      "vol_ratio": 0.7,
-      "rsi": 43.6,
-      "w52_pos_pct": 18,
+      "price": 141.83,
+      "chg_pct": 0.72,
+      "vol_ratio": 0.4,
+      "rsi": 52.3,
+      "w52_pos_pct": 19,
       "analyst_target": 233.39,
-      "analyst_upside_pct": 65.7,
+      "analyst_upside_pct": 64.6,
       "days_to_earnings": null,
       "verdict": null,
-      "news": [
-        {
-          "title": "‘Blackwell Will Be Obsolete In 15 Minutes, We Have Others Coming Along,’ Trump Says Amid Export Curbs Push — Beth Kindig Warns Of 2027 Supply Squeeze",
-          "url": "https://stocktwits.com/news-articles/markets/equity/trump-nvidia-blackwell-chip-exports-beth-kindig-2027-supply-squeeze/cNdkZr9Ra7s?.tsrc=rss"
-        },
-        {
-          "title": "Could Nvidia Stock Really Fall to $62 a Share?",
-          "url": "https://www.fool.com/investing/2026/12/24/could-nvidia-stock-really-fall-to-62-a-share/?.tsrc=rss"
-        },
-        {
-          "title": "Nvidia Became the AI Boom's Banker. That Role Looks Riskier Now",
-          "url": "https://beincrypto.com/nvidia-downgrade-ai-customers-openai-risk/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss"
-        }
-      ]
+      "news": []
     },
     {
       "ticker": "MSFT",
       "sector": "Tech / Cloud / AI",
       "layer": "Stability",
-      "price": 460.21,
-      "chg_pct": 0.28,
-      "vol_ratio": 0.4,
-      "rsi": 47.5,
-      "w52_pos_pct": 53,
+      "price": 466.63,
+      "chg_pct": 1.4,
+      "vol_ratio": 0.3,
+      "rsi": 56.6,
+      "w52_pos_pct": 56,
       "analyst_target": 635.32,
-      "analyst_upside_pct": 38.1,
+      "analyst_upside_pct": 36.2,
       "days_to_earnings": null,
       "verdict": null,
       "news": []
@@ -57,13 +44,13 @@ window.DAILY_DATA = {
       "ticker": "GOOG",
       "sector": "Tech / Search / AI",
       "layer": "Stability",
-      "price": 285.5,
-      "chg_pct": -0.18,
-      "vol_ratio": 0.5,
-      "rsi": 48.2,
-      "w52_pos_pct": 20,
+      "price": 289.2,
+      "chg_pct": 1.3,
+      "vol_ratio": 0.3,
+      "rsi": 56.4,
+      "w52_pos_pct": 22,
       "analyst_target": 389.2,
-      "analyst_upside_pct": 36.3,
+      "analyst_upside_pct": 34.6,
       "days_to_earnings": null,
       "verdict": null,
       "news": []
@@ -72,13 +59,13 @@ window.DAILY_DATA = {
       "ticker": "META",
       "sector": "Social Media / AI",
       "layer": "Growth",
-      "price": 730.22,
-      "chg_pct": -0.25,
-      "vol_ratio": 0.5,
-      "rsi": 76.8,
-      "w52_pos_pct": 81,
+      "price": 736.89,
+      "chg_pct": 0.91,
+      "vol_ratio": 0.4,
+      "rsi": 78.3,
+      "w52_pos_pct": 83,
       "analyst_target": 840.88,
-      "analyst_upside_pct": 15.2,
+      "analyst_upside_pct": 14.1,
       "days_to_earnings": null,
       "verdict": null,
       "news": []
@@ -87,41 +74,28 @@ window.DAILY_DATA = {
       "ticker": "AVGO",
       "sector": "Semiconductors",
       "layer": "Growth",
-      "price": 399.65,
-      "chg_pct": 2.75,
-      "vol_ratio": 0.5,
-      "rsi": 68.5,
-      "w52_pos_pct": 56,
+      "price": 398.38,
+      "chg_pct": -0.32,
+      "vol_ratio": 0.3,
+      "rsi": 82.6,
+      "w52_pos_pct": 55,
       "analyst_target": 502.07,
-      "analyst_upside_pct": 25.6,
+      "analyst_upside_pct": 26.0,
       "days_to_earnings": null,
       "verdict": null,
-      "news": [
-        {
-          "title": "Which cheap chip stocks are winning out",
-          "url": "https://finance.yahoo.com/video/which-cheap-chip-stocks-are-winning-out-181522934.html?.tsrc=rss"
-        },
-        {
-          "title": "Micron, Broadcom, CrowdStrike Insiders Cash Out Millions As AI Stocks Regain Momentum",
-          "url": "https://stocktwits.com/news-articles/markets/equity/micron-broadcom-crowd-strike-insiders-cash-out-millions-as-ai-stocks-regain-momentum/cNdk0o8Ra7W?.tsrc=rss"
-        },
-        {
-          "title": "Michael Burry Goes Long AVGO After Quick NVDA Exit: Says Broadcom Is ‘A Natural Winner’ As Nvidia Reign Fades",
-          "url": "https://stocktwits.com/news-articles/markets/equity/big-short-investor-michael-burry-goes-long-avgo-after-quick-nvda-exit-says-broadcom-is-a-natural-winner-as-nvidia-reign-fades/cNdK6QjRa7c?.tsrc=rss"
-        }
-      ]
+      "news": []
     },
     {
       "ticker": "MU",
       "sector": "Memory Chips",
       "layer": "Growth",
-      "price": 771.03,
-      "chg_pct": -0.37,
-      "vol_ratio": 0.6,
-      "rsi": 51.1,
-      "w52_pos_pct": 51,
+      "price": 760.19,
+      "chg_pct": -1.41,
+      "vol_ratio": 0.4,
+      "rsi": 53.7,
+      "w52_pos_pct": 49,
       "analyst_target": 1287.37,
-      "analyst_upside_pct": 67.0,
+      "analyst_upside_pct": 69.3,
       "days_to_earnings": null,
       "verdict": null,
       "news": []
@@ -130,26 +104,39 @@ window.DAILY_DATA = {
       "ticker": "IBIT",
       "sector": "Crypto",
       "layer": "Speculation",
-      "price": 26.67,
-      "chg_pct": 0.3,
-      "vol_ratio": 0.7,
-      "rsi": 36.9,
-      "w52_pos_pct": 8,
+      "price": 28.1,
+      "chg_pct": 5.36,
+      "vol_ratio": 0.8,
+      "rsi": 52.6,
+      "w52_pos_pct": 13,
       "analyst_target": null,
       "analyst_upside_pct": null,
       "days_to_earnings": null,
       "verdict": null,
-      "news": []
+      "news": [
+        {
+          "title": "IBIT Is Half Off. Bitcoin Usually Fell Further First",
+          "url": "https://www.trefis.com/stock/ibit/articles/637346/bitcoin-at-half-off-lower-a-year-later-5-of-7-times-where-ibit-stands/2026-12-22?.tsrc=rss"
+        },
+        {
+          "title": "Traders Are Shorting 51 Million Shares of BlackRock’s Bitcoin ETF. What’s Driving the Selling?",
+          "url": "https://247wallst.com/investing/cryptocurrency/2026/12/19/traders-are-shorting-51-million-shares-of-blackrocks-bitcoin-etf-whats-driving-the-selling/?.tsrc=rss"
+        },
+        {
+          "title": "$100,000 In IBIT Became About $98,000; Gold Beat It",
+          "url": "https://www.trefis.com/stock/ibit/articles/635555/100-000-in-ibit-became-91-000-in-gold-176-000/2026-12-18?.tsrc=rss"
+        }
+      ]
     },
     {
       "ticker": "GLDM",
       "sector": "Commodities / Gold",
       "layer": "Stability",
-      "price": 71.56,
-      "chg_pct": 0.49,
-      "vol_ratio": 0.7,
-      "rsi": 40.5,
-      "w52_pos_pct": 9,
+      "price": 71.79,
+      "chg_pct": 0.32,
+      "vol_ratio": 0.3,
+      "rsi": 37.3,
+      "w52_pos_pct": 10,
       "analyst_target": null,
       "analyst_upside_pct": null,
       "days_to_earnings": null,
@@ -160,13 +147,13 @@ window.DAILY_DATA = {
       "ticker": "VST",
       "sector": "Energy / Nuclear",
       "layer": "Growth",
-      "price": 147.92,
-      "chg_pct": -0.2,
-      "vol_ratio": 0.6,
-      "rsi": 64.6,
-      "w52_pos_pct": 52,
+      "price": 148.74,
+      "chg_pct": 0.55,
+      "vol_ratio": 0.3,
+      "rsi": 72.0,
+      "w52_pos_pct": 53,
       "analyst_target": 198.92,
-      "analyst_upside_pct": 34.5,
+      "analyst_upside_pct": 33.7,
       "days_to_earnings": null,
       "verdict": null,
       "news": []
@@ -175,16 +162,20 @@ window.DAILY_DATA = {
       "ticker": "APLD",
       "sector": "AI Infrastructure",
       "layer": "Speculation",
-      "price": 11.58,
-      "chg_pct": 8.43,
-      "vol_ratio": 0.8,
-      "rsi": 28.2,
+      "price": 11.76,
+      "chg_pct": 1.55,
+      "vol_ratio": 0.5,
+      "rsi": 34.9,
       "w52_pos_pct": 4,
       "analyst_target": 49.12,
       "analyst_upside_pct": null,
-      "days_to_earnings": 14,
+      "days_to_earnings": 13,
       "verdict": null,
       "news": [
+        {
+          "title": "Applied Digital’s $41 Billion in Contracted Revenue Challenges Jim Cramer’s Skepticism",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/applied-digital-41-billion-contracted-124642190.html?.tsrc=rss"
+        },
         {
           "title": "Applied Digital Soars 8% as Gerstner Buys Back Into CoreWeave: “Too Cheap to Ignore”",
           "url": "https://www.tikr.com/blog/applied-digital-soars-8-as-gerstner-buys-back-into-coreweave-too-cheap-to-ignore?ref=yahoofinance&tlnk=yf-261223-39vjp9rw&.tsrc=rss"
@@ -192,10 +183,6 @@ window.DAILY_DATA = {
         {
           "title": "Applied Digital’s $41 Billion in Lease Commitments Isn’t Enough for Jim Cramer",
           "url": "https://finance.yahoo.com/markets/stocks/articles/applied-digital-41-billion-lease-151420923.html?.tsrc=rss"
-        },
-        {
-          "title": "Applied Digital Stock In Focus As AI Tenant Funding And Chip Rules Shift",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/applied-digital-stock-focus-ai-091046417.html?.tsrc=rss"
         }
       ]
     },
@@ -203,13 +190,13 @@ window.DAILY_DATA = {
       "ticker": "OKLO",
       "sector": "Nuclear Energy",
       "layer": "Speculation",
-      "price": 20.48,
-      "chg_pct": 0.44,
-      "vol_ratio": 0.7,
-      "rsi": 41.2,
+      "price": 20.72,
+      "chg_pct": 1.17,
+      "vol_ratio": 0.5,
+      "rsi": 54.8,
       "w52_pos_pct": 3,
       "analyst_target": 46.78,
-      "analyst_upside_pct": 128.4,
+      "analyst_upside_pct": 125.8,
       "days_to_earnings": null,
       "verdict": null,
       "news": []
@@ -218,57 +205,31 @@ window.DAILY_DATA = {
       "ticker": "DRAM",
       "sector": "Memory Chips",
       "layer": "Growth",
-      "price": 40.89,
-      "chg_pct": 1.59,
-      "vol_ratio": 0.4,
-      "rsi": 42.2,
-      "w52_pos_pct": 27,
+      "price": 40.37,
+      "chg_pct": -1.27,
+      "vol_ratio": 0.3,
+      "rsi": 45.7,
+      "w52_pos_pct": 26,
       "analyst_target": null,
       "analyst_upside_pct": null,
       "days_to_earnings": null,
       "verdict": null,
-      "news": [
-        {
-          "title": "The Roundhill Memory ETF Just Had Its Longest Losing Streak This Year. Here's the 1 Move I'm Making Right Now.",
-          "url": "https://www.fool.com/investing/2026/12/10/the-roundhill-memory-etf-just-had-its-longest-losing-streak-this-year-here-s-the-1-move-i-m-making-right-now/?.tsrc=rss"
-        },
-        {
-          "title": "Beyond the GPU: Themes ETFs Launches DDRX and OPTC, Targeting the Critical Infrastructure Powering AI",
-          "url": "https://finance.yahoo.com/technology/ai/articles/beyond-gpu-themes-etfs-launches-140000629.html?.tsrc=rss"
-        },
-        {
-          "title": "Memory Selloff Gives Investors a Shot at Market’s High Flyers",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/memory-selloff-gives-investors-shot-100402451.html?.tsrc=rss"
-        }
-      ]
+      "news": []
     },
     {
       "ticker": "CCJ",
       "sector": "אנרגיה",
       "layer": "Growth",
-      "price": 67.7,
-      "chg_pct": 1.51,
-      "vol_ratio": 0.7,
-      "rsi": 48.7,
+      "price": 67.65,
+      "chg_pct": -0.07,
+      "vol_ratio": 0.5,
+      "rsi": 56.3,
       "w52_pos_pct": 14,
-      "analyst_target": 114.13,
-      "analyst_upside_pct": 68.6,
+      "analyst_target": 114.24,
+      "analyst_upside_pct": 68.9,
       "days_to_earnings": null,
       "verdict": null,
-      "news": [
-        {
-          "title": "Is Cameco (CCJ) a Buy as Wall Street Analysts Look Optimistic?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/cameco-ccj-buy-wall-street-133004207.html?.tsrc=rss"
-        },
-        {
-          "title": "Cameco Just Gained 15% in a Month but Is Still Down 27% in 2026. Did November Mark the Bottom?",
-          "url": "https://www.tikr.com/blog/cameco-just-gained-15-in-a-month-but-is-still-down-27-in-2026-did-november-mark-the-bottom?ref=yahoofinance&tlnk=yf-261223-f7wr47cx&.tsrc=rss"
-        },
-        {
-          "title": "Cameco Keeps Sliding: Why National Bank Still Sees 34% Upside After Cutting Its Target",
-          "url": "https://www.tikr.com/blog/cameco-keeps-sliding-why-national-bank-still-sees-34-upside-after-cutting-its-target?ref=yahoofinance&tlnk=yf-261222-8cfvm588&.tsrc=rss"
-        }
-      ]
+      "news": []
     }
   ],
   "watchlist_triggers": [],
@@ -276,42 +237,42 @@ window.DAILY_DATA = {
   "sector_summary": [
     {
       "sector": "AI / Semiconductors",
-      "avg_chg_pct": 4.36,
+      "avg_chg_pct": 0.72,
       "tickers": [
         "NVDA"
       ]
     },
     {
       "sector": "Tech / Cloud / AI",
-      "avg_chg_pct": 0.28,
+      "avg_chg_pct": 1.4,
       "tickers": [
         "MSFT"
       ]
     },
     {
       "sector": "Tech / Search / AI",
-      "avg_chg_pct": -0.18,
+      "avg_chg_pct": 1.3,
       "tickers": [
         "GOOG"
       ]
     },
     {
       "sector": "Social Media / AI",
-      "avg_chg_pct": -0.25,
+      "avg_chg_pct": 0.91,
       "tickers": [
         "META"
       ]
     },
     {
       "sector": "Semiconductors",
-      "avg_chg_pct": 2.75,
+      "avg_chg_pct": -0.32,
       "tickers": [
         "AVGO"
       ]
     },
     {
       "sector": "Memory Chips",
-      "avg_chg_pct": 0.61,
+      "avg_chg_pct": -1.34,
       "tickers": [
         "MU",
         "DRAM"
@@ -319,42 +280,42 @@ window.DAILY_DATA = {
     },
     {
       "sector": "Crypto",
-      "avg_chg_pct": 0.3,
+      "avg_chg_pct": 5.36,
       "tickers": [
         "IBIT"
       ]
     },
     {
       "sector": "Commodities / Gold",
-      "avg_chg_pct": 0.49,
+      "avg_chg_pct": 0.32,
       "tickers": [
         "GLDM"
       ]
     },
     {
       "sector": "Energy / Nuclear",
-      "avg_chg_pct": -0.2,
+      "avg_chg_pct": 0.55,
       "tickers": [
         "VST"
       ]
     },
     {
       "sector": "AI Infrastructure",
-      "avg_chg_pct": 8.43,
+      "avg_chg_pct": 1.55,
       "tickers": [
         "APLD"
       ]
     },
     {
       "sector": "Nuclear Energy",
-      "avg_chg_pct": 0.44,
+      "avg_chg_pct": 1.17,
       "tickers": [
         "OKLO"
       ]
     },
     {
       "sector": "אנרגיה",
-      "avg_chg_pct": 1.51,
+      "avg_chg_pct": -0.07,
       "tickers": [
         "CCJ"
       ]
