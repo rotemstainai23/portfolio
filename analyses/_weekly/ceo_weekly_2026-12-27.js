@@ -1,19 +1,19 @@
 window.WEEKLY_DATA = {
-  "generated": "2026-10-25",
-  "week_label": "שבוע 19/10-25/10",
+  "generated": "2026-12-20",
+  "week_label": "שבוע 14/12-20/12",
   "ceo_verdict": "",
   "portfolio_performance": {
-    "total_value": 1994,
-    "week_pct": -5.3,
-    "total_pnl_pct": -3.0,
+    "total_value": 1753,
+    "week_pct": 8.3,
+    "total_pnl_pct": -14.7,
     "ytd_pct": null,
-    "vs_spy_week": -3.8,
+    "vs_spy_week": 4.9,
     "regime": "risk_on"
   },
   "macro_snapshot": {
-    "vix": 19.45,
-    "spy_week_pct": -1.5,
-    "qqq_week_pct": -3.2,
+    "vix": 17.39,
+    "spy_week_pct": 3.4,
+    "qqq_week_pct": 7.2,
     "dxy_trend": null,
     "rate_outlook": null,
     "regime_note": null
@@ -22,7 +22,7 @@ window.WEEKLY_DATA = {
     {
       "ticker": "NVDA",
       "company": "NVDA",
-      "price_change_pct": -2.9,
+      "price_change_pct": 12.5,
       "status": "",
       "key_news": "",
       "headline": "",
@@ -31,7 +31,7 @@ window.WEEKLY_DATA = {
     {
       "ticker": "MSFT",
       "company": "MSFT",
-      "price_change_pct": -2.8,
+      "price_change_pct": 2.4,
       "status": "",
       "key_news": "",
       "headline": "",
@@ -40,7 +40,7 @@ window.WEEKLY_DATA = {
     {
       "ticker": "GOOG",
       "company": "GOOG",
-      "price_change_pct": -8.0,
+      "price_change_pct": 3.8,
       "status": "",
       "key_news": "",
       "headline": "",
@@ -49,7 +49,7 @@ window.WEEKLY_DATA = {
     {
       "ticker": "META",
       "company": "META",
-      "price_change_pct": -12.8,
+      "price_change_pct": 9.7,
       "status": "",
       "key_news": "",
       "headline": "",
@@ -58,7 +58,7 @@ window.WEEKLY_DATA = {
     {
       "ticker": "AVGO",
       "company": "AVGO",
-      "price_change_pct": -6.6,
+      "price_change_pct": 21.2,
       "status": "",
       "key_news": "",
       "headline": "",
@@ -67,7 +67,7 @@ window.WEEKLY_DATA = {
     {
       "ticker": "MU",
       "company": "MU",
-      "price_change_pct": -5.8,
+      "price_change_pct": 13.6,
       "status": "WATCHLIST",
       "key_news": "**ועדת השקעות - ישיבה** **אימות קלטים** * HANDOFF אנליסט: קיבלנו",
       "headline": "",
@@ -76,7 +76,7 @@ window.WEEKLY_DATA = {
     {
       "ticker": "IBIT",
       "company": "IBIT",
-      "price_change_pct": -1.4,
+      "price_change_pct": -3.5,
       "status": "",
       "key_news": "",
       "headline": "",
@@ -85,7 +85,7 @@ window.WEEKLY_DATA = {
     {
       "ticker": "GLDM",
       "company": "GLDM",
-      "price_change_pct": -4.2,
+      "price_change_pct": -1.2,
       "status": "",
       "key_news": "",
       "headline": "",
@@ -94,7 +94,7 @@ window.WEEKLY_DATA = {
     {
       "ticker": "VST",
       "company": "VST",
-      "price_change_pct": -9.1,
+      "price_change_pct": 6.3,
       "status": "",
       "key_news": "",
       "headline": "",
@@ -103,7 +103,7 @@ window.WEEKLY_DATA = {
     {
       "ticker": "APLD",
       "company": "APLD",
-      "price_change_pct": -10.5,
+      "price_change_pct": 5.4,
       "status": "",
       "key_news": "",
       "headline": "",
@@ -112,7 +112,7 @@ window.WEEKLY_DATA = {
     {
       "ticker": "OKLO",
       "company": "OKLO",
-      "price_change_pct": -12.2,
+      "price_change_pct": 19.0,
       "status": "",
       "key_news": "",
       "headline": "",
@@ -121,7 +121,7 @@ window.WEEKLY_DATA = {
     {
       "ticker": "DRAM",
       "company": "DRAM",
-      "price_change_pct": -4.6,
+      "price_change_pct": 5.9,
       "status": null,
       "key_news": "[ic: לא התקבל פלט מ-Groq]",
       "headline": "",
@@ -130,7 +130,7 @@ window.WEEKLY_DATA = {
     {
       "ticker": "CCJ",
       "company": "CCJ",
-      "price_change_pct": -5.6,
+      "price_change_pct": 8.3,
       "status": "WATCHLIST",
       "key_news": "| מדד | ערך | | --- | --- | | שם חברה | CAMECO CORPORATION |",
       "headline": "",
@@ -165,16 +165,16 @@ window.WEEKLY_DATA = {
   "action_items": [],
   "macro": {
     "spy": {
-      "price": 759.97,
-      "chg_week": -1.5
+      "price": 727.39,
+      "chg_week": 3.4
     },
     "qqq": {
-      "price": 704.4,
-      "chg_week": -3.2
+      "price": 677.9,
+      "chg_week": 7.2
     },
     "vix": {
-      "price": 19.45,
-      "chg_week": 18.2
+      "price": 17.39,
+      "chg_week": -33.7
     }
   }
 };
