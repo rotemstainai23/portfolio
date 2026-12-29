@@ -1,12 +1,12 @@
 {
-  "generated": "2026-12-28",
-  "generated_time": "09:05",
-  "market_date": "2026-12-28",
+  "generated": "2026-12-29",
+  "generated_time": "08:58",
+  "market_date": "2026-12-29",
   "has_alerts": false,
   "alert_tickers": [],
   "macro": {
-    "spy_chg_pct": 0.79,
-    "qqq_chg_pct": 0.53,
+    "spy_chg_pct": -0.22,
+    "qqq_chg_pct": -0.32,
     "vix": null
   },
   "holdings": [
@@ -14,13 +14,13 @@
       "ticker": "NVDA",
       "sector": "AI / Semiconductors",
       "layer": "Growth",
-      "price": 141.83,
-      "chg_pct": 0.72,
-      "vol_ratio": 0.4,
-      "rsi": 52.3,
+      "price": 141.85,
+      "chg_pct": 0.01,
+      "vol_ratio": 0.5,
+      "rsi": 59.6,
       "w52_pos_pct": 19,
       "analyst_target": 233.39,
-      "analyst_upside_pct": 64.6,
+      "analyst_upside_pct": 64.5,
       "days_to_earnings": null,
       "verdict": null,
       "news": []
@@ -29,13 +29,13 @@
       "ticker": "MSFT",
       "sector": "Tech / Cloud / AI",
       "layer": "Stability",
-      "price": 466.63,
-      "chg_pct": 1.4,
-      "vol_ratio": 0.3,
-      "rsi": 56.6,
-      "w52_pos_pct": 56,
+      "price": 463.73,
+      "chg_pct": -0.62,
+      "vol_ratio": 0.4,
+      "rsi": 52.1,
+      "w52_pos_pct": 55,
       "analyst_target": 635.32,
-      "analyst_upside_pct": 36.2,
+      "analyst_upside_pct": 37.0,
       "days_to_earnings": null,
       "verdict": null,
       "news": []
@@ -44,13 +44,13 @@
       "ticker": "GOOG",
       "sector": "Tech / Search / AI",
       "layer": "Stability",
-      "price": 289.2,
-      "chg_pct": 1.3,
-      "vol_ratio": 0.3,
-      "rsi": 56.4,
-      "w52_pos_pct": 22,
-      "analyst_target": 389.2,
-      "analyst_upside_pct": 34.6,
+      "price": 285.76,
+      "chg_pct": -1.19,
+      "vol_ratio": 0.6,
+      "rsi": 51.5,
+      "w52_pos_pct": 20,
+      "analyst_target": 389.87,
+      "analyst_upside_pct": 36.4,
       "days_to_earnings": null,
       "verdict": null,
       "news": []
@@ -59,13 +59,13 @@
       "ticker": "META",
       "sector": "Social Media / AI",
       "layer": "Growth",
-      "price": 736.89,
-      "chg_pct": 0.91,
-      "vol_ratio": 0.4,
-      "rsi": 78.3,
-      "w52_pos_pct": 83,
+      "price": 729.11,
+      "chg_pct": -1.06,
+      "vol_ratio": 0.6,
+      "rsi": 71.9,
+      "w52_pos_pct": 80,
       "analyst_target": 840.88,
-      "analyst_upside_pct": 14.1,
+      "analyst_upside_pct": 15.3,
       "days_to_earnings": null,
       "verdict": null,
       "news": []
@@ -74,13 +74,13 @@
       "ticker": "AVGO",
       "sector": "Semiconductors",
       "layer": "Growth",
-      "price": 398.38,
-      "chg_pct": -0.32,
-      "vol_ratio": 0.3,
-      "rsi": 82.6,
-      "w52_pos_pct": 55,
+      "price": 404.12,
+      "chg_pct": 1.44,
+      "vol_ratio": 0.5,
+      "rsi": 88.0,
+      "w52_pos_pct": 58,
       "analyst_target": 502.07,
-      "analyst_upside_pct": 26.0,
+      "analyst_upside_pct": 24.2,
       "days_to_earnings": null,
       "verdict": null,
       "news": []
@@ -89,26 +89,39 @@
       "ticker": "MU",
       "sector": "Memory Chips",
       "layer": "Growth",
-      "price": 760.19,
-      "chg_pct": -1.41,
-      "vol_ratio": 0.4,
-      "rsi": 53.7,
-      "w52_pos_pct": 49,
+      "price": 746.26,
+      "chg_pct": -1.83,
+      "vol_ratio": 0.6,
+      "rsi": 58.2,
+      "w52_pos_pct": 48,
       "analyst_target": 1287.37,
-      "analyst_upside_pct": 69.3,
+      "analyst_upside_pct": 72.5,
       "days_to_earnings": null,
       "verdict": null,
-      "news": []
+      "news": [
+        {
+          "title": "This Memory Underdog Has Crushed MU, WDC, DRAM In 2026 — Wall Street Sees Another 140% Upside",
+          "url": "https://stocktwits.com/news-articles/markets/equity/nlst-2026-rally-outperforms-mu-wdc-dram-nasdaq-relisting-memory-prices/cNdwjOGRaOb?.tsrc=rss"
+        },
+        {
+          "title": "Beth Kindig Sees Google Rivaling Nvidia In 2027 AI Chip Race — But Sees A Bigger Threat Putting Micron In Focus",
+          "url": "https://stocktwits.com/news-articles/markets/equity/beth-kindig-google-rivaling-nvidia-2027-ai-chip-race-bigger-threat-micron-focus/cNdw1b7Raay?.tsrc=rss"
+        },
+        {
+          "title": "Why Nvidia and Micron stocks hold the S&P 500’s 2027 fate",
+          "url": "https://www.thestreet.com/investing/stocks/nvidia-micron-stocks-sp-500-2027-earnings-fate?.tsrc=rss"
+        }
+      ]
     },
     {
       "ticker": "IBIT",
       "sector": "Crypto",
       "layer": "Speculation",
-      "price": 28.1,
-      "chg_pct": 5.36,
-      "vol_ratio": 0.8,
+      "price": 27.52,
+      "chg_pct": -2.06,
+      "vol_ratio": 0.4,
       "rsi": 52.6,
-      "w52_pos_pct": 13,
+      "w52_pos_pct": 11,
       "analyst_target": null,
       "analyst_upside_pct": null,
       "days_to_earnings": null,
@@ -132,11 +145,11 @@
       "ticker": "GLDM",
       "sector": "Commodities / Gold",
       "layer": "Stability",
-      "price": 71.79,
-      "chg_pct": 0.32,
-      "vol_ratio": 0.3,
-      "rsi": 37.3,
-      "w52_pos_pct": 10,
+      "price": 71.05,
+      "chg_pct": -1.03,
+      "vol_ratio": 0.8,
+      "rsi": 35.4,
+      "w52_pos_pct": 8,
       "analyst_target": null,
       "analyst_upside_pct": null,
       "days_to_earnings": null,
@@ -147,13 +160,13 @@
       "ticker": "VST",
       "sector": "Energy / Nuclear",
       "layer": "Growth",
-      "price": 148.74,
-      "chg_pct": 0.55,
-      "vol_ratio": 0.3,
-      "rsi": 72.0,
-      "w52_pos_pct": 53,
+      "price": 147.99,
+      "chg_pct": -0.5,
+      "vol_ratio": 0.4,
+      "rsi": 70.7,
+      "w52_pos_pct": 52,
       "analyst_target": 198.92,
-      "analyst_upside_pct": 33.7,
+      "analyst_upside_pct": 34.4,
       "days_to_earnings": null,
       "verdict": null,
       "news": []
@@ -162,41 +175,28 @@
       "ticker": "APLD",
       "sector": "AI Infrastructure",
       "layer": "Speculation",
-      "price": 11.76,
-      "chg_pct": 1.55,
-      "vol_ratio": 0.5,
-      "rsi": 34.9,
+      "price": 11.91,
+      "chg_pct": 1.28,
+      "vol_ratio": 0.7,
+      "rsi": 41.9,
       "w52_pos_pct": 4,
       "analyst_target": 49.12,
       "analyst_upside_pct": null,
-      "days_to_earnings": 10,
+      "days_to_earnings": 9,
       "verdict": null,
-      "news": [
-        {
-          "title": "“At Least Four Neocloud Acquisitions” Are Coming in 2027, per SemiAnalysis. So Where Does That Leave Nebius and IREN?",
-          "url": "https://www.tikr.com/blog/at-least-four-neocloud-acquisitions-are-coming-in-2027-per-semianalysis-so-where-does-that-leave-nebius-and-iren?ref=yahoofinance&tlnk=yf-261227-j66cf33r&.tsrc=rss"
-        },
-        {
-          "title": "Applied Digital’s $41 Billion in Contracted Revenue Challenges Jim Cramer’s Skepticism",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/applied-digital-41-billion-contracted-124642190.html?.tsrc=rss"
-        },
-        {
-          "title": "Applied Digital Soars 8% as Gerstner Buys Back Into CoreWeave: “Too Cheap to Ignore”",
-          "url": "https://www.tikr.com/blog/applied-digital-soars-8-as-gerstner-buys-back-into-coreweave-too-cheap-to-ignore?ref=yahoofinance&tlnk=yf-261223-39vjp9rw&.tsrc=rss"
-        }
-      ]
+      "news": []
     },
     {
       "ticker": "OKLO",
       "sector": "Nuclear Energy",
       "layer": "Speculation",
-      "price": 20.72,
-      "chg_pct": 1.17,
-      "vol_ratio": 0.5,
-      "rsi": 54.8,
+      "price": 20.44,
+      "chg_pct": -1.35,
+      "vol_ratio": 0.9,
+      "rsi": 60.7,
       "w52_pos_pct": 3,
       "analyst_target": 46.78,
-      "analyst_upside_pct": 125.8,
+      "analyst_upside_pct": 128.9,
       "days_to_earnings": null,
       "verdict": null,
       "news": []
@@ -205,11 +205,11 @@
       "ticker": "DRAM",
       "sector": "Memory Chips",
       "layer": "Growth",
-      "price": 40.37,
-      "chg_pct": -1.27,
-      "vol_ratio": 0.3,
-      "rsi": 45.7,
-      "w52_pos_pct": 26,
+      "price": 39.97,
+      "chg_pct": -0.99,
+      "vol_ratio": 0.8,
+      "rsi": 51.1,
+      "w52_pos_pct": 25,
       "analyst_target": null,
       "analyst_upside_pct": null,
       "days_to_earnings": null,
@@ -220,13 +220,13 @@
       "ticker": "CCJ",
       "sector": "אנרגיה",
       "layer": "Growth",
-      "price": 67.65,
-      "chg_pct": -0.07,
-      "vol_ratio": 0.5,
-      "rsi": 56.3,
-      "w52_pos_pct": 14,
+      "price": 67.08,
+      "chg_pct": -0.84,
+      "vol_ratio": 0.6,
+      "rsi": 58.4,
+      "w52_pos_pct": 13,
       "analyst_target": 114.95,
-      "analyst_upside_pct": 69.9,
+      "analyst_upside_pct": 71.4,
       "days_to_earnings": null,
       "verdict": null,
       "news": []
@@ -237,42 +237,42 @@
   "sector_summary": [
     {
       "sector": "AI / Semiconductors",
-      "avg_chg_pct": 0.72,
+      "avg_chg_pct": 0.01,
       "tickers": [
         "NVDA"
       ]
     },
     {
       "sector": "Tech / Cloud / AI",
-      "avg_chg_pct": 1.4,
+      "avg_chg_pct": -0.62,
       "tickers": [
         "MSFT"
       ]
     },
     {
       "sector": "Tech / Search / AI",
-      "avg_chg_pct": 1.3,
+      "avg_chg_pct": -1.19,
       "tickers": [
         "GOOG"
       ]
     },
     {
       "sector": "Social Media / AI",
-      "avg_chg_pct": 0.91,
+      "avg_chg_pct": -1.06,
       "tickers": [
         "META"
       ]
     },
     {
       "sector": "Semiconductors",
-      "avg_chg_pct": -0.32,
+      "avg_chg_pct": 1.44,
       "tickers": [
         "AVGO"
       ]
     },
     {
       "sector": "Memory Chips",
-      "avg_chg_pct": -1.34,
+      "avg_chg_pct": -1.41,
       "tickers": [
         "MU",
         "DRAM"
@@ -280,42 +280,42 @@
     },
     {
       "sector": "Crypto",
-      "avg_chg_pct": 5.36,
+      "avg_chg_pct": -2.06,
       "tickers": [
         "IBIT"
       ]
     },
     {
       "sector": "Commodities / Gold",
-      "avg_chg_pct": 0.32,
+      "avg_chg_pct": -1.03,
       "tickers": [
         "GLDM"
       ]
     },
     {
       "sector": "Energy / Nuclear",
-      "avg_chg_pct": 0.55,
+      "avg_chg_pct": -0.5,
       "tickers": [
         "VST"
       ]
     },
     {
       "sector": "AI Infrastructure",
-      "avg_chg_pct": 1.55,
+      "avg_chg_pct": 1.28,
       "tickers": [
         "APLD"
       ]
     },
     {
       "sector": "Nuclear Energy",
-      "avg_chg_pct": 1.17,
+      "avg_chg_pct": -1.35,
       "tickers": [
         "OKLO"
       ]
     },
     {
       "sector": "אנרגיה",
-      "avg_chg_pct": -0.07,
+      "avg_chg_pct": -0.84,
       "tickers": [
         "CCJ"
       ]
