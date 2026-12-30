@@ -1,12 +1,12 @@
 window.DAILY_DATA = {
-  "generated": "2026-12-29",
-  "generated_time": "08:58",
-  "market_date": "2026-12-29",
+  "generated": "2026-12-30",
+  "generated_time": "08:51",
+  "market_date": "2026-12-30",
   "has_alerts": false,
   "alert_tickers": [],
   "macro": {
-    "spy_chg_pct": -0.22,
-    "qqq_chg_pct": -0.32,
+    "spy_chg_pct": -0.31,
+    "qqq_chg_pct": -0.58,
     "vix": null
   },
   "holdings": [
@@ -14,13 +14,13 @@ window.DAILY_DATA = {
       "ticker": "NVDA",
       "sector": "AI / Semiconductors",
       "layer": "Growth",
-      "price": 141.85,
-      "chg_pct": 0.01,
+      "price": 140.11,
+      "chg_pct": -1.23,
       "vol_ratio": 0.5,
-      "rsi": 59.6,
-      "w52_pos_pct": 19,
+      "rsi": 58.9,
+      "w52_pos_pct": 17,
       "analyst_target": 233.39,
-      "analyst_upside_pct": 64.5,
+      "analyst_upside_pct": 66.6,
       "days_to_earnings": null,
       "verdict": null,
       "news": []
@@ -29,13 +29,13 @@ window.DAILY_DATA = {
       "ticker": "MSFT",
       "sector": "Tech / Cloud / AI",
       "layer": "Stability",
-      "price": 463.73,
-      "chg_pct": -0.62,
+      "price": 461.84,
+      "chg_pct": -0.41,
       "vol_ratio": 0.4,
-      "rsi": 52.1,
-      "w52_pos_pct": 55,
+      "rsi": 42.8,
+      "w52_pos_pct": 54,
       "analyst_target": 635.32,
-      "analyst_upside_pct": 37.0,
+      "analyst_upside_pct": 37.6,
       "days_to_earnings": null,
       "verdict": null,
       "news": []
@@ -44,13 +44,13 @@ window.DAILY_DATA = {
       "ticker": "GOOG",
       "sector": "Tech / Search / AI",
       "layer": "Stability",
-      "price": 285.76,
-      "chg_pct": -1.19,
+      "price": 281.75,
+      "chg_pct": -1.4,
       "vol_ratio": 0.6,
-      "rsi": 51.5,
-      "w52_pos_pct": 20,
+      "rsi": 51.4,
+      "w52_pos_pct": 17,
       "analyst_target": 389.87,
-      "analyst_upside_pct": 36.4,
+      "analyst_upside_pct": 38.4,
       "days_to_earnings": null,
       "verdict": null,
       "news": []
@@ -59,13 +59,13 @@ window.DAILY_DATA = {
       "ticker": "META",
       "sector": "Social Media / AI",
       "layer": "Growth",
-      "price": 729.11,
-      "chg_pct": -1.06,
+      "price": 722.07,
+      "chg_pct": -0.97,
       "vol_ratio": 0.6,
-      "rsi": 71.9,
-      "w52_pos_pct": 80,
+      "rsi": 67.4,
+      "w52_pos_pct": 78,
       "analyst_target": 840.88,
-      "analyst_upside_pct": 15.3,
+      "analyst_upside_pct": 16.5,
       "days_to_earnings": null,
       "verdict": null,
       "news": []
@@ -74,42 +74,55 @@ window.DAILY_DATA = {
       "ticker": "AVGO",
       "sector": "Semiconductors",
       "layer": "Growth",
-      "price": 404.12,
-      "chg_pct": 1.44,
-      "vol_ratio": 0.5,
-      "rsi": 88.0,
-      "w52_pos_pct": 58,
+      "price": 397.98,
+      "chg_pct": -1.52,
+      "vol_ratio": 0.4,
+      "rsi": 83.6,
+      "w52_pos_pct": 55,
       "analyst_target": 502.07,
-      "analyst_upside_pct": 24.2,
+      "analyst_upside_pct": 26.2,
       "days_to_earnings": null,
       "verdict": null,
-      "news": []
+      "news": [
+        {
+          "title": "NVDA Vs. AVGO — Strategist Picks Nvidia Over Broadcom Even As The Stocks ‘Work Well As A Pair’",
+          "url": "https://stocktwits.com/news-articles/markets/equity/nvda-vs-avgo-strategist-picks-nvidia-over-broadcom-stocks-work-well-as-a-pair/cNdyZuKRafn?.tsrc=rss"
+        },
+        {
+          "title": "3 of My Favorite AI Stocks for 2027",
+          "url": "https://www.fool.com/investing/2026/12/29/3-of-my-favorite-ai-stocks-for-2027/?.tsrc=rss"
+        },
+        {
+          "title": "Broadcom Customers Must Answer This 1 Question. If Not, They Don’t Get Any AI Chips.",
+          "url": "https://www.barchart.com/story/news/9470598/broadcom-customers-must-answer-this-1-question-if-not-they-dont-get-any-ai-chips?.tsrc=rss"
+        }
+      ]
     },
     {
       "ticker": "MU",
       "sector": "Memory Chips",
       "layer": "Growth",
-      "price": 746.26,
-      "chg_pct": -1.83,
-      "vol_ratio": 0.6,
-      "rsi": 58.2,
-      "w52_pos_pct": 48,
+      "price": 712.35,
+      "chg_pct": -4.54,
+      "vol_ratio": 0.8,
+      "rsi": 55.4,
+      "w52_pos_pct": 44,
       "analyst_target": 1287.37,
-      "analyst_upside_pct": 72.5,
+      "analyst_upside_pct": 80.7,
       "days_to_earnings": null,
       "verdict": null,
       "news": [
         {
-          "title": "This Memory Underdog Has Crushed MU, WDC, DRAM In 2026 — Wall Street Sees Another 140% Upside",
-          "url": "https://stocktwits.com/news-articles/markets/equity/nlst-2026-rally-outperforms-mu-wdc-dram-nasdaq-relisting-memory-prices/cNdwjOGRaOb?.tsrc=rss"
+          "title": "NVDA, INTC, MU Face Emboldened China In 2027 — Huawei Touts Record $150B Sales This Year, More Investment",
+          "url": "https://stocktwits.com/news-articles/markets/equity/nvda-intc-mu-face-emboldened-china-in-2027-huawei-touts-record-150b-sales/cNdytDnRaQP?.tsrc=rss"
         },
         {
-          "title": "Beth Kindig Sees Google Rivaling Nvidia In 2027 AI Chip Race — But Sees A Bigger Threat Putting Micron In Focus",
-          "url": "https://stocktwits.com/news-articles/markets/equity/beth-kindig-google-rivaling-nvidia-2027-ai-chip-race-bigger-threat-micron-focus/cNdw1b7Raay?.tsrc=rss"
+          "title": "MU Risks Its Longest Losing Streak Of 2026 As China Deadline Looms — Analyst Downplays Memory Price Crash Fears",
+          "url": "https://stocktwits.com/news-articles/markets/equity/mu-risks-longest-losing-streak-2026-china-deadline-analyst-downplays-memory-price-crash-fears/cNdyrZORaQR?.tsrc=rss"
         },
         {
-          "title": "Why Nvidia and Micron stocks hold the S&P 500’s 2027 fate",
-          "url": "https://www.thestreet.com/investing/stocks/nvidia-micron-stocks-sp-500-2027-earnings-fate?.tsrc=rss"
+          "title": "Micron's Deep Discount to Walmart Baffles Ross Gerber, Who Sees a Massive Buyback Opportunity",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/microns-deep-discount-walmart-baffles-062513768.html?.tsrc=rss"
         }
       ]
     },
@@ -117,39 +130,26 @@ window.DAILY_DATA = {
       "ticker": "IBIT",
       "sector": "Crypto",
       "layer": "Speculation",
-      "price": 27.52,
-      "chg_pct": -2.06,
+      "price": 27.11,
+      "chg_pct": -1.49,
       "vol_ratio": 0.4,
-      "rsi": 52.6,
-      "w52_pos_pct": 11,
+      "rsi": 51.2,
+      "w52_pos_pct": 10,
       "analyst_target": null,
       "analyst_upside_pct": null,
       "days_to_earnings": null,
       "verdict": null,
-      "news": [
-        {
-          "title": "Short Sellers Target ASST, MSTR, IBIT – But Bitcoin’s Rebound In December Has Complicated The Trade",
-          "url": "https://stocktwits.com/news-articles/markets/equity/asst-mstr-ibit-short-interest-december-jumps-bitcoin-rally/cNdMJZaRaBz?.tsrc=rss"
-        },
-        {
-          "title": "IBIT Is Half Off. Bitcoin Usually Fell Further First",
-          "url": "https://www.trefis.com/stock/ibit/articles/637346/bitcoin-at-half-off-lower-a-year-later-5-of-7-times-where-ibit-stands/2026-12-22?.tsrc=rss"
-        },
-        {
-          "title": "Traders Are Shorting 51 Million Shares of BlackRock’s Bitcoin ETF. What’s Driving the Selling?",
-          "url": "https://247wallst.com/investing/cryptocurrency/2026/12/19/traders-are-shorting-51-million-shares-of-blackrocks-bitcoin-etf-whats-driving-the-selling/?.tsrc=rss"
-        }
-      ]
+      "news": []
     },
     {
       "ticker": "GLDM",
       "sector": "Commodities / Gold",
       "layer": "Stability",
-      "price": 71.05,
-      "chg_pct": -1.03,
-      "vol_ratio": 0.8,
-      "rsi": 35.4,
-      "w52_pos_pct": 8,
+      "price": 70.01,
+      "chg_pct": -1.46,
+      "vol_ratio": 1.0,
+      "rsi": 33.7,
+      "w52_pos_pct": 5,
       "analyst_target": null,
       "analyst_upside_pct": null,
       "days_to_earnings": null,
@@ -160,13 +160,13 @@ window.DAILY_DATA = {
       "ticker": "VST",
       "sector": "Energy / Nuclear",
       "layer": "Growth",
-      "price": 147.99,
-      "chg_pct": -0.5,
-      "vol_ratio": 0.4,
-      "rsi": 70.7,
-      "w52_pos_pct": 52,
+      "price": 146.81,
+      "chg_pct": -0.8,
+      "vol_ratio": 0.6,
+      "rsi": 67.6,
+      "w52_pos_pct": 50,
       "analyst_target": 198.92,
-      "analyst_upside_pct": 34.4,
+      "analyst_upside_pct": 35.5,
       "days_to_earnings": null,
       "verdict": null,
       "news": []
@@ -175,28 +175,41 @@ window.DAILY_DATA = {
       "ticker": "APLD",
       "sector": "AI Infrastructure",
       "layer": "Speculation",
-      "price": 11.91,
-      "chg_pct": 1.28,
-      "vol_ratio": 0.7,
-      "rsi": 41.9,
+      "price": 11.69,
+      "chg_pct": -1.85,
+      "vol_ratio": 0.9,
+      "rsi": 42.1,
       "w52_pos_pct": 4,
       "analyst_target": 49.12,
       "analyst_upside_pct": null,
-      "days_to_earnings": 9,
+      "days_to_earnings": 8,
       "verdict": null,
-      "news": []
+      "news": [
+        {
+          "title": "Towns, Not Tenants, Are Applied Digital's Big Risk",
+          "url": "https://www.trefis.com/stock/apld/articles/639727/towns-not-tenants-are-applied-digital-s-big-risk/2026-12-29?.tsrc=rss"
+        },
+        {
+          "title": "Dear Applied Digital Stock Fans, Mark Your Calendars for January 7",
+          "url": "https://www.barchart.com/story/news/9471090/dear-applied-digital-stock-fans-mark-your-calendars-for-january-7?.tsrc=rss"
+        },
+        {
+          "title": "Applied Digital Is Down 77% From Its May High. What Will It Take to Get Back to $50?",
+          "url": "https://www.tikr.com/blog/applied-digital-is-down-77-from-its-may-high-what-will-it-take-to-get-back-to-50?ref=yahoofinance&tlnk=yf-261229-x38gwmg6&.tsrc=rss"
+        }
+      ]
     },
     {
       "ticker": "OKLO",
       "sector": "Nuclear Energy",
       "layer": "Speculation",
-      "price": 20.44,
-      "chg_pct": -1.35,
+      "price": 20.23,
+      "chg_pct": -1.03,
       "vol_ratio": 0.9,
-      "rsi": 60.7,
+      "rsi": 56.7,
       "w52_pos_pct": 3,
       "analyst_target": 46.78,
-      "analyst_upside_pct": 128.9,
+      "analyst_upside_pct": 131.2,
       "days_to_earnings": null,
       "verdict": null,
       "news": []
@@ -205,28 +218,41 @@ window.DAILY_DATA = {
       "ticker": "DRAM",
       "sector": "Memory Chips",
       "layer": "Growth",
-      "price": 39.97,
-      "chg_pct": -0.99,
-      "vol_ratio": 0.8,
-      "rsi": 51.1,
-      "w52_pos_pct": 25,
+      "price": 38.97,
+      "chg_pct": -2.5,
+      "vol_ratio": 0.7,
+      "rsi": 47.9,
+      "w52_pos_pct": 23,
       "analyst_target": null,
       "analyst_upside_pct": null,
       "days_to_earnings": null,
       "verdict": null,
-      "news": []
+      "news": [
+        {
+          "title": "The Roundhill Memory ETF Just Had Its Longest Losing Streak This Year. Here's the 1 Move I'm Making Right Now.",
+          "url": "https://www.fool.com/investing/2026/12/10/the-roundhill-memory-etf-just-had-its-longest-losing-streak-this-year-here-s-the-1-move-i-m-making-right-now/?.tsrc=rss"
+        },
+        {
+          "title": "Beyond the GPU: Themes ETFs Launches DDRX and OPTC, Targeting the Critical Infrastructure Powering AI",
+          "url": "https://finance.yahoo.com/technology/ai/articles/beyond-gpu-themes-etfs-launches-140000629.html?.tsrc=rss"
+        },
+        {
+          "title": "Memory Selloff Gives Investors a Shot at Market’s High Flyers",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/memory-selloff-gives-investors-shot-100402451.html?.tsrc=rss"
+        }
+      ]
     },
     {
       "ticker": "CCJ",
       "sector": "אנרגיה",
       "layer": "Growth",
-      "price": 67.08,
-      "chg_pct": -0.84,
-      "vol_ratio": 0.6,
-      "rsi": 58.4,
-      "w52_pos_pct": 13,
-      "analyst_target": 114.95,
-      "analyst_upside_pct": 71.4,
+      "price": 66.29,
+      "chg_pct": -1.18,
+      "vol_ratio": 0.8,
+      "rsi": 53.6,
+      "w52_pos_pct": 12,
+      "analyst_target": 114.5,
+      "analyst_upside_pct": 72.7,
       "days_to_earnings": null,
       "verdict": null,
       "news": []
@@ -237,42 +263,42 @@ window.DAILY_DATA = {
   "sector_summary": [
     {
       "sector": "AI / Semiconductors",
-      "avg_chg_pct": 0.01,
+      "avg_chg_pct": -1.23,
       "tickers": [
         "NVDA"
       ]
     },
     {
       "sector": "Tech / Cloud / AI",
-      "avg_chg_pct": -0.62,
+      "avg_chg_pct": -0.41,
       "tickers": [
         "MSFT"
       ]
     },
     {
       "sector": "Tech / Search / AI",
-      "avg_chg_pct": -1.19,
+      "avg_chg_pct": -1.4,
       "tickers": [
         "GOOG"
       ]
     },
     {
       "sector": "Social Media / AI",
-      "avg_chg_pct": -1.06,
+      "avg_chg_pct": -0.97,
       "tickers": [
         "META"
       ]
     },
     {
       "sector": "Semiconductors",
-      "avg_chg_pct": 1.44,
+      "avg_chg_pct": -1.52,
       "tickers": [
         "AVGO"
       ]
     },
     {
       "sector": "Memory Chips",
-      "avg_chg_pct": -1.41,
+      "avg_chg_pct": -3.52,
       "tickers": [
         "MU",
         "DRAM"
@@ -280,42 +306,42 @@ window.DAILY_DATA = {
     },
     {
       "sector": "Crypto",
-      "avg_chg_pct": -2.06,
+      "avg_chg_pct": -1.49,
       "tickers": [
         "IBIT"
       ]
     },
     {
       "sector": "Commodities / Gold",
-      "avg_chg_pct": -1.03,
+      "avg_chg_pct": -1.46,
       "tickers": [
         "GLDM"
       ]
     },
     {
       "sector": "Energy / Nuclear",
-      "avg_chg_pct": -0.5,
+      "avg_chg_pct": -0.8,
       "tickers": [
         "VST"
       ]
     },
     {
       "sector": "AI Infrastructure",
-      "avg_chg_pct": 1.28,
+      "avg_chg_pct": -1.85,
       "tickers": [
         "APLD"
       ]
     },
     {
       "sector": "Nuclear Energy",
-      "avg_chg_pct": -1.35,
+      "avg_chg_pct": -1.03,
       "tickers": [
         "OKLO"
       ]
     },
     {
       "sector": "אנרגיה",
-      "avg_chg_pct": -0.84,
+      "avg_chg_pct": -1.18,
       "tickers": [
         "CCJ"
       ]
